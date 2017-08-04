@@ -1,6 +1,6 @@
 The settings file contains all information attestor needs for analysing or verifying a Java program. It is provided in JSON-format and contains four main sections: input, output, options and modelChecking.
 
-A skeleton settings file can be found [here](). TODO!!
+A skeleton settings file can be found [here](https://github.com/moves-rwth/attestor-examples/blob/master/settings_skeleton.json).
 
 ### Input
 This section is dedicated to the input for the state space generation. That is, the program-to-be-analysed, the HRG(s) and the initial heap state is expected. The input skeleton looks like the following
@@ -40,7 +40,7 @@ This setting corresponds to a program analysis on an empty heap **without any ab
   2. DLList, standard doubly-linked list, where each element of type `DLListNode` contains a `next`- and `prev`-field
   3. BT, standard binary tree, where each element of type `BTNode` contains a `left`- and `right`-field
 
-  In case the user-provided data structure has different names for the type or fields, please specify this in a seperated  renaming file. A skeleton renaming file for each predefined data structure is provided in `/assets/dataStructures`. Please modify this file according to your needs!
+  In case the user-provided data structure has different names for the type or fields, please specify this in a seperated  renaming file. A skeleton renaming file for each predefined data structure is provided in [`/assets/dataStructures`](https://github.com/moves-rwth/attestor/tree/master/src/main/assets/dataStructures). Please modify this file according to your needs!
 
 * a user-defined grammar
   ```
@@ -50,7 +50,7 @@ This setting corresponds to a program analysis on an empty heap **without any ab
   }
   ```
 
-  For an example grammar file see [singly-linked list grammar](). TODO: add link here!
+  For an example grammar file see [singly-linked list grammar](https://github.com/moves-rwth/attestor/blob/master/src/main/assets/predefinedGrammars/SLList.json).
 
 Note that you may specify a default path by 
 ```"defaultPath":"YOUR_DEFAULT_PATH"```
