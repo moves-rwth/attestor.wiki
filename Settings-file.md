@@ -82,11 +82,24 @@ that relieves you from providing  each path separately. The default path is over
 You can also use the predefined folder names instead of specifying them yourself.
 
 ### Options
-Properties that influence the state space generation, such as abstraction strategies or abort criteria, are settled here. Filling this section is *completely optional*. If it is left empty, the following default is assumed: TODO!! 
-
+Properties that influence the state space generation, such as abstraction strategies or abort criteria, are settled here. Filling this section is *completely optional*. 
 ```
     "options":{}
 ```
+If it is left empty, the following default is assumed:  
+
+* maxStateSpaceSize = 3000 
+* maxStateSize = 50 
+* minDereferenceDepth = 0
+* nullDistanceEnabled = false
+* aggressiveReturnAbstraction = true
+* removeDeadVariables = true
+* indexedMode = false
+* stateLabelingAutomaton = null
+* stateRefinementAutomaton = null
+
+You can set any of these options using ```"OPTION":"YOUR_VALUE"```
+An explanation of the effect of each option can be found TODO
 
 ### Model Checking
 In this section the LTL formula, that need checking, are provided. If this section is left empty, no model checking is performed. Instead only a state space is generated (this includes simple checks for null pointer derefs! TODO: more?).
