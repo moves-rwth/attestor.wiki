@@ -3,7 +3,7 @@ Attestor is called from the command line by typing
 ```{r, engine='sh'}
 attestor -sf YOUR_SETTINGSFILE
 ```
-where `YOUR_SETTINGSFILE` is a [[json-formatted settings file | ]].
+where `YOUR_SETTINGSFILE` is a [[json-formatted settings file |settings-file ]].
 
 ### Optional Command Line Options 
 
