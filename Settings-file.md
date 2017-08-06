@@ -2,6 +2,7 @@ The settings file contains all information attestor needs for analysing or verif
 
 A skeleton settings file can be found [here](https://github.com/moves-rwth/attestor-examples/blob/master/settings_skeleton.json).
 
+
 ### Input
 This section is dedicated to the input for the state space generation. That is, the program-to-be-analysed, the HRG(s) and the initial heap state is expected. The input skeleton looks like the following
 
@@ -75,7 +76,9 @@ Possible options are:
 
 Note that you may specify a default path by 
 ```"defaultPath":"YOUR_DEFAULT_PATH"```
-that relieves you from providing a classpath and path for the initial state and grammar. The default path is overridden by any specific path you define.
+that relieves you from providing  each path separately. The default path is overridden by any specific path you define.  
+
+You can also use the predefined folder names instead of specifying them yourself.
 
 ### Options
 Properties that influence the state space generation, such as abstraction strategies or abort criteria, are settled here. Filling this section is *completely optional*. If it is left empty, the following default is assumed: TODO!! 
