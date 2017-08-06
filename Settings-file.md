@@ -2,6 +2,7 @@ The settings file contains all information attestor needs for analysing or verif
 
 A skeleton settings file can be found [here](https://github.com/moves-rwth/attestor-examples/blob/master/settings_skeleton.json).
 
+Note on paths: We recommend using relative paths and the command line option ```"rp" <ROOT_PATH>``` if the root location of those paths differs from the home directory of attestor.
 
 ### Input
 This section is dedicated to the input for the state space generation. That is, the program-to-be-analysed, the HRG(s) and the initial heap state is expected. The input skeleton looks like the following
