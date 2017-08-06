@@ -88,18 +88,24 @@ Properties that influence the state space generation, such as abstraction strate
 ```
 If it is left empty, the following default is assumed:  
 
-* maxStateSpaceSize = 3000 
-* maxStateSize = 50 
-* minDereferenceDepth = 0
+* maxStateSpaceSize = 3000   
+ the analysis will terminate after the number of generated states exceeds this value
+* maxStateSize = 50  
+  the analysis will terminate after the size of one generated state exceeds this value 
+* minDereferenceDepth = 0  
+ if this value is >0, abstraction will be performed in a different mode, where embeddings may not use nodes reachable in 'value' steps from a variable.
 * nullDistanceEnabled = false
+ if this option is enabled, embeddings may not use nodes reachable in 'minDereferenceDepth' steps from ```null```
 * aggressiveReturnAbstraction = true
+ if this option is enabled, abstraction will ignore the minDereferenceDepth at return statements (this can reduce the number of terminal states of a method and can thereby shrink the overall statespace considerately).
 * removeDeadVariables = true
+if this option is enabled, a live variable analysis is performed and any dead variables are removed from the heap.
 * indexedMode = false
+if this option in enabled, analysis will consider the index of nonterminals 
 * stateLabelingAutomaton = null
 * stateRefinementAutomaton = null
 
 You can set any of these options using ```"OPTION":"YOUR_VALUE"```
-An explanation of the effect of each option can be found TODO
 
 ### Model Checking
 In this section the LTL formula, that need checking, are provided. If this section is left empty, no model checking is performed. Instead only a state space is generated (this includes simple checks for null pointer derefs! TODO: more?).
