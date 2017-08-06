@@ -65,13 +65,17 @@ Filling this section is *completely optional*. If it is left empty, no output wi
 Possible options are:
 
 * statespace, to generate a html file of the generated state space and of all states in it, so that you can explore it.  
- ```"statateSpace":{"path":"PATH_TO_STATESPACE_FOLDER", "folder":"NAME_OF_STATESPACE_FOLDER"}```
-* terminal states, to generate html files of each generated terminal state. This is especially useful if your statespace is quite large.  
+ ```"stateSpace":{"path":"PATH_TO_STATESPACE_FOLDER", "folder":"NAME_OF_STATESPACE_FOLDER"}```
+* terminal states, to generate html files of each generated terminal state (this is especially useful if your statespace is quite large).  
  ```"terminalStates":{"path":"PATH_TO_FOLDER", "folder":"FOLDER_FOR_TERMINAL_STATES"}```
 * grammar, to generate a html file containing the grammar (Use this to check whether the grammar looks as you expected).    
 ```"grammar":{"path":"PATH_TO_FOLDER","folder":"FOLDER_FOR_GRAMMAR"}```
 * big states: use this to generate a html of each state exceeding a given threshold (Use this if you are unsure whether abstraction works as intended).  
-```"bigStates":{"threshold":"THRESHOLD","path":"PATH_TO_FOLDER","folder":"FOLDER_FOR_BIGSTATES"}```
+```"bigStates":{"threshold":"THRESHOLD","path":"PATH_TO_FOLDER","folder":"FOLDER_FOR_BIG_STATES"}```
+
+Note that you may specify a default path by 
+```"defaultPath":"YOUR_DEFAULT_PATH"```
+that relieves you from providing a classpath and path for the initial state and grammar. The default path is overridden by any specific path you define.
 
 ### Options
 Properties that influence the state space generation, such as abstraction strategies or abort criteria, are settled here. Filling this section is *completely optional*. If it is left empty, the following default is assumed: TODO!! 
