@@ -23,11 +23,9 @@ This setting corresponds to a program analysis on an empty heap **without any ab
   ```
   "initialState":{
       "path":"PATH_TO_YOUR_INITIAL_STATE",
-       "file":"NAME_OF_YOUR_INITIAL_STATE.json",
-        "description":"A heap with an arbitrary BiMap"
+       "file":"NAME_OF_YOUR_INITIAL_STATE.json"
   }
   ```
-  TODO: is description optional?
 * a direction to use arbitrary many predefined grammars 
   ```
   "predefinedGrammars":[
@@ -40,7 +38,7 @@ This setting corresponds to a program analysis on an empty heap **without any ab
   2. DLList, standard doubly-linked list, where each element of type `DLListNode` contains a `next`- and `prev`-field
   3. BT, standard binary tree, where each element of type `BTNode` contains a `left`- and `right`-field
 
-  In case the user-provided data structure has different names for the type or fields, please specify this in a seperated  renaming file. A skeleton renaming file for each predefined data structure is provided in [`/assets/dataStructures`](https://github.com/moves-rwth/attestor/tree/master/src/main/assets/dataStructures). Please modify this file according to your needs!
+ In case the user-provided data structure has different names for the type or fields, please specify this in a seperated  renaming file. A skeleton renaming file for each predefined data structure is provided in [`/assets/dataStructures`](https://github.com/moves-rwth/attestor/tree/master/src/main/assets/dataStructures). Please modify this file according to your needs.
 
 * a user-defined grammar
   ```
@@ -54,7 +52,7 @@ This setting corresponds to a program analysis on an empty heap **without any ab
 
 Note that you may specify a default path by 
 ```"defaultPath":"YOUR_DEFAULT_PATH"```
-that relieves you from providing a classpath and path for the initial state.
+that relieves you from providing a classpath and path for the initial state and grammar. The default path is overridden by any specific path you define.
 
 ### Output
 In this section the output behaviour of attestor is set. Its skeleton is the following
@@ -63,8 +61,17 @@ In this section the output behaviour of attestor is set. Its skeleton is the fol
     "output":{}
 ```
 
-Filling this section is *completely optional*. If it is left empty, the following default is assumed: TODO!!
+Filling this section is *completely optional*. If it is left empty, no output will be generated.
 Possible options are:
+
+* statespace, to generate a html file of the generated state space and of all states in it, so that you can explore it.  
+ ```"statateSpace":{"path":"PATH_TO_STATESPACE_FOLDER", "folder":"NAME_OF_STATESPACE_FOLDER"}```
+* terminal states, to generate html files of each generated terminal state. This is especially useful if your statespace is quite large.  
+ ```"terminalStates":{"path":"PATH_TO_FOLDER", "folder":"FOLDER_FOR_TERMINAL_STATES"}```
+* grammar, to generate a html file containing the grammar (Use this to check whether the grammar looks as you expected).    
+```"grammar":{"path":"PATH_TO_FOLDER","folder":"FOLDER_FOR_GRAMMAR"}```
+* big states: use this to generate a html of each state exceeding a given threshold (Use this if you are unsure whether abstraction works as intended).  
+```"bigStates":{"threshold":"THRESHOLD","path":"PATH_TO_FOLDER","folder":"FOLDER_FOR_BIGSTATES"}```
 
 ### Options
 Properties that influence the state space generation, such as abstraction strategies or abort criteria, are settled here. Filling this section is *completely optional*. If it is left empty, the following default is assumed: TODO!! 
