@@ -12,6 +12,8 @@ Additionally basic properties may be controlled via the command line, while more
 Careful: options specified via the command-line *overwrite* those specified in the settings file!
 
 The following command-line options are available.
+ * general
+   * ```-rp PATH``` Sets the path prefix, that is prepended to *every* specified path (for input as well as output settings).
 
  * state space generation  
    * ```-m METHOD_NAME``` Sets the method, that is to be analysed.
@@ -26,4 +28,4 @@ The following command-line options are available.
 * output 
    * ```-v``` Enables debug output.
    * ```-html``` Exports the generated state space.
-   * ```-ghtml`` Exports the utilised grammar. TODO: not yet implemented!
+   * ```-ghtml``` Exports the utilised grammar. TODO: not yet implemented!
