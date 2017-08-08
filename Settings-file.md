@@ -114,3 +114,11 @@ In this section the LTL formula, that need checking, are provided. If this secti
 ```
     "modelChecking":{}
 ```
+Filling this section is *completely optional*. Possible options are:
+
+ * ```"enabled" = BOOL_VALUE```, **default: false**
+ Turns model checking on/off.
+
+ * ```"formulae" = FORMULA_STRING```, **default: ""**
+ A comma-separated string of [[LTL formulae in positive normal form| ]].
+
