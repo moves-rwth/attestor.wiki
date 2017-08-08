@@ -82,30 +82,31 @@ that relieves you from providing  each path separately. The default path is over
 You can also use the predefined folder names instead of specifying them yourself.
 
 ### Options
-Properties that influence the state space generation, such as abstraction strategies or abort criteria, are settled here. Filling this section is *completely optional*. 
+Properties that influence the state space generation, such as abstraction strategies or abort criteria, are settled here. 
+
 ```
     "options":{}
 ```
-If it is left empty, the following default is assumed:  
+Filling this section is *completely optional*. Possible options are:
 
-* maxStateSpaceSize = 3000   
- the analysis will terminate after the number of generated states exceeds this value
-* maxStateSize = 50  
-  the analysis will terminate after the size of one generated state exceeds this value 
-* minDereferenceDepth = 0  
- if this value is >0, abstraction will be performed in a different mode, where embeddings may not use nodes reachable in 'value' steps from a variable.
-* nullDistanceEnabled = false
- if this option is enabled, embeddings may not use nodes reachable in 'minDereferenceDepth' steps from ```null```
-* aggressiveReturnAbstraction = true
- if this option is enabled, abstraction will ignore the minDereferenceDepth at return statements (this can reduce the number of terminal states of a method and can thereby shrink the overall statespace considerately).
-* removeDeadVariables = true
-if this option is enabled, a live variable analysis is performed and any dead variables are removed from the heap.
-* indexedMode = false
-if this option in enabled, analysis will consider the index of nonterminals 
-* stateLabelingAutomaton = null
-* stateRefinementAutomaton = null
+ * ```"maxStateSpaceSize" = INT_VALUE```, **default: 3000**
+  The analysis aborts with an error message after the number of states in the state space exceeds the specified value.
+ * ```"maxStateSize" = INT_VALUE```, **default: 50**
+ The analysis aborts with an error message after the of one state exceeds the specified value.
+ * ```"minDereferenceDepth" = INT_VALUE```, **default: 0**
+ This value specifies the size of the neighbourhood of each variable, that is *not* considered for abstraction. A value of 1 e.g. means, that the subgraph reachable in 1 step from a variable, is not abstracted.
+ * ```"nullDistanceEnabled" = BOOL_VALUE```, **default: false**
+ If this option is enabled, the neighbourhood (reachable in as many steps as specified by ```minDereferenceDepth```)  of ```null``` is not considered for abstraction.
+ * ```"aggressiveReturnAbstraction" = BOOL_VALUE```, **default: true**
+ If this option is enabled, abstraction ignores the ```minDereferenceDepth``` at return statements. Note: This may reduce the number of terminal states of a method and thereby shrink the overall state space considerately!
+ * ```"removeDeadVariables" = BOOL_VALUE```, **default: true**
+ If this option is enabled, dead variables are automatically removed from the heap.
+ * ```"indexedMode" = BOOL_VALUE```, **default: false**
+ If this option in enabled, analysis will additionally consider the index of nonterminals. Note that running attestor in the indexed mode requires an *indexed grammar* as well. For an example of a case study running in indexed mode see the [AVL tree case study](https://github.com/moves-rwth/attestor-examples/tree/master/avltree).
 
-You can set any of these options using ```"OPTION":"YOUR_VALUE"```
+ TODO:
+ * ```"stateLabelingAutomaton" = ???```, **default: null**
+ * ```"stateRefinementAutomaton" = ???```, **default: null**
 
 ### Model Checking
 In this section the LTL formula, that need checking, are provided. If this section is left empty, no model checking is performed. Instead only a state space is generated (this includes simple checks for null pointer derefs! TODO: more?).
