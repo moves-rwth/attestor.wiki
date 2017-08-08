@@ -63,7 +63,7 @@ In this section the output behaviour of attestor is set. Its skeleton is the fol
     "output":{}
 ```
 
-Filling this section is *completely optional*. If it is left empty, no output will be generated.
+Filling this section is *completely optional*. If it is left empty, no output (except from a textual analysis summary) will be generated.
 Possible options are:
 
 * statespace, to generate a html file of the generated state space and of all states in it, so that you can explore it.  
