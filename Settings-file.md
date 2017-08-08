@@ -103,6 +103,7 @@ Filling this section is *completely optional*. Possible options are:
  If this option is enabled, dead variables are automatically removed from the heap.
  * ```"indexedMode" = BOOL_VALUE```, **default: false**
  If this option in enabled, analysis will additionally consider the index of nonterminals. Note that running attestor in the indexed mode requires an *indexed grammar* as well. For an example of a case study running in indexed mode see the [AVL tree case study](https://github.com/moves-rwth/attestor-examples/tree/master/avltree).
+ * ```aggressive-threshold : INT_VALUE```TODO!
 
  TODO:
  * ```"stateLabelingAutomaton" = ???```, **default: null**
