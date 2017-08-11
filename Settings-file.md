@@ -44,7 +44,7 @@ This setting corresponds to a program analysis on an empty heap **without any ab
 
 * a user-defined grammar
   ```
-  "grammar":{
+  "userDefinedGrammar":{
       "path":"PATH_TO_YOUR_GRAMMAR_FILE",
       "file":"YOUR_GRAMMAR_FILE.json"
   }
@@ -93,17 +93,17 @@ Filling this section is *completely optional*. Possible options are:
   The analysis aborts with an error message after the number of states in the state space exceeds the specified value.
  * ```"maxStateSize" = INT_VALUE```, **default: 50**
  The analysis aborts with an error message after the of one state exceeds the specified value.
- * ```"minDereferenceDepth" = INT_VALUE```, **default: 0**
+ * ```"abstractionDistance" = INT_VALUE```, **default: 0**
  This value specifies the size of the neighbourhood of each variable, that is *not* considered for abstraction. A value of 1 e.g. means, that the subgraph reachable in 1 step from a variable, is not abstracted.
  * ```"nullDistanceEnabled" = BOOL_VALUE```, **default: false**
- If this option is enabled, the neighbourhood (reachable in as many steps as specified by ```minDereferenceDepth```)  of ```null``` is not considered for abstraction.
+ If this option is enabled, the neighbourhood (reachable in as many steps as specified by ```abstractionDistance```)  of ```null``` is not considered for abstraction.
  * ```"aggressiveReturnAbstraction" = BOOL_VALUE```, **default: true**
  If this option is enabled, abstraction ignores the ```minDereferenceDepth``` at return statements. Note: This may reduce the number of terminal states of a method and thereby shrink the overall state space considerately!
  * ```"removeDeadVariables" = BOOL_VALUE```, **default: true**
  If this option is enabled, dead variables are automatically removed from the heap.
  * ```"indexedMode" = BOOL_VALUE```, **default: false**
  If this option in enabled, analysis will additionally consider the index of nonterminals. Note that running attestor in the indexed mode requires an *indexed grammar* as well. For an example of a case study running in indexed mode see the [AVL tree case study](https://github.com/moves-rwth/attestor-examples/tree/master/avltree).
- * ```aggressive-threshold : INT_VALUE```, **default: 13**, Once a state of this size is reached, the ```minDereferenceDepth``` for this state is set to 0.
+ * ```aggressiveAbstractionThreshold : INT_VALUE```, **default: 13**, Once a state of this size is reached, the ```abstractionDistance``` for this state is set to 0.
 
  TODO:
  * ```"stateLabelingAutomaton" = ???```, **default: null**
