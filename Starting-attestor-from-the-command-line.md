@@ -17,7 +17,7 @@ The following command-line options are available.
 
  * state space generation  
    * ```-m METHOD_NAME``` Sets the method, that is to be analysed.
-   * ```-d INT_VALUE``` Specifies the size of the neighbourhood of each variable, which is not considered for abstraction. A value of 1 e.g. means, that the subgraph reachable in 1 step from a variable, is not abstracted.
+   * ```-ad INT_VALUE``` Specifies the distance to each variable, within which abstraction is disallowed. A value of 1 e.g. means, that the subgraph reachable in 1 step from a variable is not abstracted.
    * ```-msp INT_VALUE``` The analysis aborts with an error message after the number of states in the state space exceeds the specified value.
    * ```-mh INT_VALUE``` The analysis aborts with an error message after one state exceeds the specified value.
    * ```-ar``` If this option is enabled, abstraction ignores the depth argument specified with ```-d``` at return statements. Note: This may reduce the number of terminal states of a method and thereby shrink the overall state space considerately!
