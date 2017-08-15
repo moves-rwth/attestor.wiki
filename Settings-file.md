@@ -16,7 +16,7 @@ This section is dedicated to the input for the state space generation. That is, 
         },
         "initialState":{},
         "predefinedGrammars":[],
-        "grammar":{}
+        "userDefinedGrammar":{}
     }
 ```
 This setting corresponds to a program analysis on an empty heap **without any abstraction** (as no grammar for abstraction and no initial state are provided)! You may change this by providing
