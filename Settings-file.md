@@ -95,8 +95,8 @@ Filling this section is *completely optional*. Possible options are:
  The analysis aborts with an error message after the of one state exceeds the specified value.
  * ```"abstractionDistance" = INT_VALUE```, **default: 0**
  This value specifies the size of the neighbourhood of each variable, that is *not* considered for abstraction. A value of 1 e.g. means, that the subgraph reachable in 1 step from a variable, is not abstracted.
- * ```"nullDistanceEnabled" = BOOL_VALUE```, **default: false**
- If this option is enabled, the neighbourhood (reachable in as many steps as specified by ```abstractionDistance```)  of ```null``` is not considered for abstraction.
+ * ```"aggressiveNullAbstraction" = BOOL_VALUE```, **default: true**
+ Specifies whether the neighbourhood (reachable in as many steps as specified by ```abstractionDistance```)  of ```null``` not considered for abstraction is set to 0 (regardless of the ``àbstractionDistance```value).
  * ```"aggressiveReturnAbstraction" = BOOL_VALUE```, **default: true**
  If this option is enabled, abstraction ignores the ```minDereferenceDepth``` at return statements. Note: This may reduce the number of terminal states of a method and thereby shrink the overall state space considerately!
  * ```"removeDeadVariables" = BOOL_VALUE```, **default: true**
