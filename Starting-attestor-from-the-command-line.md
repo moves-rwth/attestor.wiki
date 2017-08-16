@@ -24,7 +24,7 @@ The following command-line options are available.
    * ```-at INT_VALUE``` This number specifies from which heap configuration size on, the abstraction distance is set to 0. Note: This affects only those heap configurations, whose size exceed this threshold! TODO: This option is only applicable, if indexed mode is enabled! (still true?)
 
 * model checking
-   * ```-mc FORMULAE_STRING``` This option enables model checking for the provided [[LTL formulae| ]]. The latter are given by a comma-separated string. 
+   * ```-mc FORMULAE_STRING``` This option enables model checking for the provided [[LTL formulae|ltl-formula ]]. The latter are given by a comma-separated string. 
 * output 
    * ```-v``` Enables debug output.
    * ```-html``` Exports the generated state space.
