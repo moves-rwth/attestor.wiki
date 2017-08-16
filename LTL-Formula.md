@@ -31,16 +31,16 @@ Supported atomic propositions <atomicprop> are
 	    | "{" <varSel> " != " <varSel> "}"
 ```
 
-where <variable> is a Java program variable, i.e. build from lower- and upper-case letters, numbers, "_" and "$" and <varSel> is either a variable or a field reference <variable>"."<variable>.
+where <variable> is a Java program variable, i.e. build from lower- and upper-case letters, numbers, "_" and "$", <selectorList> is a []-enclosed comma-seprated list of fields and <varSel> is either a variable or a field reference <variable>"."<variable>.
 
 We describe the atomic propositions in detail:
- - tree
- - btree
- - sll
- - dll
- - visited
- - visitedBy
- - identicNeighbours
- - isReachable
- - == and !=
-
+ - ```tree```, the heap consists of a tree only
+ - ```btree```, the heap consists of a binary tree only 
+ - ```sll```, the heap consists of a singly-linked list only
+ - ```dll```, the heap consists of a doubly-linked list only
+ - ```visited```, all heap objects have been visited
+ - ```visitedBy( <variable> )```, all heap objects have been visited by the specified variable
+ - ```identicNeighbours```, the neighbourhood of each heap object is preserved
+ - ```isReachable( <variable> , <variable> )```, the second variable is reachable (by following arbitrary fields) from the first one
+- ```isReachable( <variable> , <variable>, <selList> )```, the second variable is reachable from the first one by following  fields from <selList> only
+ - ```<variable> == <variable>``` (```<variable> != <variable>```), the specified variables refer to the same (a different) object
