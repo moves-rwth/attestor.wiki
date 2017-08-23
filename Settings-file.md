@@ -81,6 +81,17 @@ that relieves you from providing  each path separately. The default path is over
 
 You can also use the predefined folder names instead of specifying them yourself.
 
+
+***
+**For debugging purpose only**
+
+* customHCs, to generate an html file containing debug HCs    
+```"customHCs":{"path":"PATH_TO_FOLDER","folder":"FOLDER_FOR_HCS"}```
+
+The list of debug HCs is tracked in the output settings and filled with output settings' method:
+```addCustomHc(String label, HeapConfiguration hc)```
+
+
 ### Options
 Properties that influence the state space generation, such as abstraction strategies or abort criteria, are settled here. 
 
