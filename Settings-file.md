@@ -100,9 +100,9 @@ Properties that influence the state space generation, such as abstraction strate
 ```
 Filling this section is *completely optional*. Possible options are:
 
- * ```"maxStateSpaceSize" : INT_VALUE```, **default: 3000**
+ * ```"maximalStateSpace" : INT_VALUE```, **default: 3000**
   The analysis aborts with an error message after the number of states in the state space exceeds the specified value.
- * ```"maxStateSize" : INT_VALUE```, **default: 50**
+ * ```"maximalHeap" : INT_VALUE```, **default: 50**
  The analysis aborts with an error message after the of one state exceeds the specified value.
  * ```"abstractionDistance" : INT_VALUE```, **default: 0**
  This value specifies the size of the neighbourhood of each variable, that is *not* considered for abstraction. A value of 1 e.g. means, that the subgraph reachable in 1 step from a variable, is not abstracted.
