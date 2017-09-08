@@ -10,8 +10,8 @@ For formulating the program specification attestor supports LTL formulae in posi
 <stateform> ::= "!" <atomicprop> 
 		| "(" <ltlform> "&" <ltlform> ")"
 		| "(" <ltlform> "|" <ltlform> ")"
-<term> ::= "true"
-	        | "false"	
+<term> ::= "T"
+	        | "F"	
 		| <atomicprop>
 ```
 
@@ -23,7 +23,7 @@ Supported atomic propositions <atomicprop> are
 	    | "{" "sll" "}"
 	    | "{" "dll" "}"
 	    | "{" "visited" "}"
-	    | "{" "visitedBy(" <variable> ")" "}"
+	    | "{" "visited(" <variable> ")" "}"
 	    | "{" "identicNeighbours" "}"
 	    | "{" "isReachable(" <variable> "," <variable> ")" "}"
 	    | "{" "isReachable(" <variable> "," <variable> "," <selectorList> ")" "}"
