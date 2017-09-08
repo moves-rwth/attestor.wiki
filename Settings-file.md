@@ -116,10 +116,6 @@ Filling this section is *completely optional*. Possible options are:
  If this option in enabled, analysis will additionally consider the index of nonterminals. Note that running attestor in the indexed mode requires an *indexed grammar* as well. For an example of a case study running in indexed mode see the [AVL tree case study](https://github.com/moves-rwth/attestor-examples/tree/master/avltree).
  * ```aggressiveAbstractionThreshold : INT_VALUE```, **default: 13**, Once a state of this size is reached, the ```abstractionDistance``` for this state is set to 0.
 
- TODO:
- * ```"stateLabelingAutomaton" : ???```, **default: null**
- * ```"stateRefinementAutomaton" : ???```, **default: null**
-
 ### Model Checking
 In this section the LTL formula, that need checking, are provided. If this section is left empty, no model checking is performed. Instead only a state space is generated (this includes simple checks for null pointer derefs! TODO: more?).
 
