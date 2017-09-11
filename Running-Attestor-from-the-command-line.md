@@ -14,6 +14,8 @@ Careful: options specified via the command-line *overwrite* those specified in t
 The following command-line options are available.
  * general
    * ```-rp PATH``` Sets the path prefix, that is prepended to *every* specified path (for input as well as output settings).
+   * ```-ne``` or ```--no-export``` Ignores all outputs specified in a settings file.
+
 
  * state space generation  
    * ```-m METHOD_NAME``` Sets the method, that is to be analysed.
