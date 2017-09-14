@@ -10,8 +10,8 @@ For formulating the program specification attestor supports LTL formulae in posi
 <stateform> ::= "!" <atomicprop> 
 		| "(" <ltlform> "&" <ltlform> ")"
 		| "(" <ltlform> "|" <ltlform> ")"
-<term> ::= "T"
-	        | "F"	
+<term> ::= "true"
+	        | "false"	
 		| <atomicprop>
 ```
 
@@ -27,6 +27,7 @@ Supported atomic propositions <atomicprop> are
 	    | "{" "identicNeighbours" "}"
 	    | "{" "isReachable(" <variable> "," <variable> ")" "}"
 	    | "{" "isReachable(" <variable> "," <variable> "," <selectorList> ")" "}"
+	    | "{" "terminated" "}"
 	    | "{" <varSel> " == " <varSel> "}"
 	    | "{" <varSel> " != " <varSel> "}"
 ```
@@ -43,4 +44,5 @@ We describe the atomic propositions in detail:
  - ```identicNeighbours```, the neighbourhood of each heap object is preserved
  - ```isReachable( <variable> , <variable> )```, the second variable is reachable (by following arbitrary fields) from the first one
 - ```isReachable( <variable> , <variable>, <selList> )```, the second variable is reachable from the first one by following  fields from <selList> only
+ - ```terminated```, the current state is final
  - ```<variable> == <variable>``` (```<variable> != <variable>```), the specified variables refer to the same (a different) object
