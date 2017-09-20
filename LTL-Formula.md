@@ -1,13 +1,16 @@
-For formulating the program specification attestor supports LTL formulae in positive normal form. They are build from the following grammar (given in BNF):
+For formulating the program specification attestor supports LTL formulae (which are then transformed into positive normal form). They are build from the following grammar (given in BNF):
 
 ```
 <ltlform> ::= <stateform> 
 		| "X" <ltlform>
+                | "G" <ltlform>
+                | "F" <ltlform>
 		| <term>
 		| "(" <ltlform> "U" <ltlform> ")"
 		| "(" <ltlform> "R" <ltlform> ")"
+                | "(" <ltlform> "->" <ltlform> ")"
 	
-<stateform> ::= "!" <atomicprop> 
+<stateform> ::= "!" <ltlform> 
 		| "(" <ltlform> "&" <ltlform> ")"
 		| "(" <ltlform> "|" <ltlform> ")"
 <term> ::= "true"
