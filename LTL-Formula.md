@@ -44,7 +44,7 @@ We describe the atomic propositions in detail:
  - ```sll```, the heap consists of a singly-linked list only
  - ```dll```, the heap consists of a doubly-linked list only
  - ```visited```, all heap objects have been visited
- - ```visitedBy( <variable> )```, all heap objects have been visited by the specified variable
+ - ```visited( <variable> )```, all heap objects have been visited by the specified variable
  - ```identicNeighbours```, the neighbourhood of each heap object is preserved
  - ```isReachable( <variable> , <variable> )```, the second variable is reachable (by following arbitrary fields) from the first one
 - ```isReachable( <variable> , <variable>, <selList> )```, the second variable is reachable from the first one by following  fields from <selList> only
