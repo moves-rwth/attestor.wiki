@@ -22,20 +22,21 @@ Supported atomic propositions <atomicprop> are
 
 ```
 <atomicprop> ::= "{" "tree" "}"
-	    | "{" "btree" "}"
-	    | "{" "sll" "}"
-	    | "{" "dll" "}"
+	    | "{" "btree" "}"*
+	    | "{" "sll" "}"*
+	    | "{" "dll" "}"*
 	    | "{" "visited" "}"
 	    | "{" "visited(" <variable> ")" "}"
 	    | "{" "identicNeighbours" "}"
 	    | "{" "isReachable(" <variable> "," <variable> ")" "}"
-	    | "{" "isReachable(" <variable> "," <variable> "," <selectorList> ")" "}"
+	    | "{" "isReachable(" <variable> "," <variable> "," <selectorList> ")" "}"*
 	    | "{" "terminated" "}"
-	    | "{" <varSel> " == " <varSel> "}"
-	    | "{" <varSel> " != " <varSel> "}"
+	    | "{" <var> " == " <var> "}"
+	    | "{" <var> " != " <var> "}"
+    * not supported yet
 ```
 
-where <variable> is a Java program variable, i.e. build from lower- and upper-case letters, numbers, "_" and "$", <selectorList> is a []-enclosed comma-seprated list of fields and <varSel> is either a variable or a field reference <variable>"."<variable>.
+where <variable> is a Java program variable, i.e. build from lower- and upper-case letters, numbers, "_" and "$", <selectorList> is a []-enclosed comma-seprated list of fields and <var> is a variable.
 
 We describe the atomic propositions in detail:
  - ```tree```, the heap consists of a tree only
