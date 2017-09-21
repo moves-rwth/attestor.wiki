@@ -21,7 +21,7 @@ For formulating the program specification attestor supports LTL formulae (which 
 Supported atomic propositions <atomicprop> are
 
 ```
-<atomicprop> ::= "{" "tree" "}"
+<atomicprop> ::= "{" "tree" "}"*
 	    | "{" "btree" "}"*
 	    | "{" "sll" "}"*
 	    | "{" "dll" "}"*
