@@ -128,5 +128,5 @@ Filling this section is *completely optional*. Possible options are:
  Turns model checking on/off.
 
  * ```"formulae" : FORMULA_STRING```, **default: ""**
- A comma-separated string of [[LTL formulae in positive normal form|ltl-formula ]].
+ A semicolon-separated string of [[LTL formulae in positive normal form|ltl-formula ]].
 
