@@ -1,9 +1,10 @@
 Attestor is called from the command line by typing
 
 ```{r, engine='sh'}
-attestor -sf YOUR_SETTINGSFILE
+attestor -rp YOUR_PATH -sf YOUR_SETTINGSFILE
 ```
 where `YOUR_SETTINGSFILE` is a [[json-formatted settings file |settings-file ]].
+and `YOUR_PATH` is the path to your example directory (use "." if you start attestor from within this directory)
 
 ### Optional Command Line Options 
 
