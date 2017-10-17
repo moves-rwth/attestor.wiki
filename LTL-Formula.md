@@ -36,7 +36,7 @@ Supported atomic propositions <atomicprop> are
     * not supported yet
 ```
 
-where <variable> is a Java program variable, i.e. build from lower- and upper-case letters, numbers, "_" and "$", <selectorList> is a []-enclosed comma-seprated list of fields and <var> is a variable.
+where `<variable>` is a Java program variable, i.e. build from lower- and upper-case letters, numbers, "_" and "$", `<selectorList>` is a []-enclosed comma-seprated list of fields and `<var>` is a variable.
 
 We describe the atomic propositions in detail:
  - ```tree```, the heap consists of a tree only
