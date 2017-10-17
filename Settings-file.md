@@ -113,7 +113,7 @@ Filling this section is *completely optional*. Possible options are:
  * ```"removeDeadVariables" : BOOL_VALUE```, **default: true**
  If this option is enabled, dead variables are automatically removed from the heap.
  * ```"indexedMode" : BOOL_VALUE```, **default: false**
- If this option in enabled, analysis will additionally consider the index of nonterminals. Note that running attestor in the indexed mode requires an *indexed grammar* as well. For an example of a case study running in indexed mode see the [AVL tree case study](https://github.com/moves-rwth/attestor-examples/tree/master/avltree).
+ If this option in enabled, analysis will additionally consider the index of nonterminals. Note that running attestor in the indexed mode can handle both indexed and non-indexed nonterminals, but causes some overhead. For an example of a case study running in indexed mode see the [AVL tree case study](https://github.com/moves-rwth/attestor-examples/tree/master/avltree).
  * ```aggressiveAbstractionThreshold : INT_VALUE```, **default: 13**, Once a state of this size is reached, the ```abstractionDistance``` for this state is set to 0.
 
 ### Model Checking
