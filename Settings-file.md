@@ -100,6 +100,8 @@ Properties that influence the state space generation, such as abstraction strate
 ```
 Filling this section is *completely optional*. Possible options are:
 
+ * ```"garbageCollection" : BOOLEAN_VALUE```, **default: false**
+  If this option is set to true, the state space generation performs garbage collection. That is, all nodes and attached edges that are not reachable by any program variable are deleted. Furthermore, the atomic proposition "garbage collected" will be added to each state in which at least one unreachable node has been deleted. 
  * ```"maximalStateSpace" : INT_VALUE```, **default: 3000**
   The analysis aborts with an error message after the number of states in the state space exceeds the specified value.
  * ```"maximalHeap" : INT_VALUE```, **default: 50**
