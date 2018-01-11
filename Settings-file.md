@@ -52,6 +52,15 @@ This setting corresponds to a program analysis on an empty heap **without any ab
 
   For an example grammar file see [singly-linked list grammar](https://github.com/moves-rwth/attestor/blob/master/src/main/assets/predefinedGrammars/SLList.json).
 
+* user-defined contracts 
+  ```
+        "contracts":{
+            "path":"PATH_TO_YOUR_CONTRACT_FILES",
+            "files":["FILENAME_1","FILENAME_2"],
+        },
+  ```
+Whenever the analysis finds a precondition which is specified in the contracts, it will apply the given postconditions instead of analysing the method. You can combine this with the output option "contracts" to analyse expensive methods only once.
+
 Note that you may specify a default path by 
 ```"defaultPath":"YOUR_DEFAULT_PATH"```
 that relieves you from providing a classpath and path for the initial state and grammar. The default path is overridden by any specific path you define.
