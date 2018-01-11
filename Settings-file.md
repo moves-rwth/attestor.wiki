@@ -79,6 +79,18 @@ Possible options are:
  ```"stateSpace":{"path":"PATH_TO_STATESPACE_FOLDER", "folder":"NAME_OF_STATESPACE_FOLDER"}```
 * grammar, to generate a html file containing the grammar (Use this to check whether the grammar looks as you expected).    
 ```"grammar":{"path":"PATH_TO_FOLDER","folder":"FOLDER_FOR_GRAMMAR"}```
+* contracts, to generate json files containing (some) generated contracts for reuse
+```
+      "contracts":{
+            "path":"PATH_TO_FOLDER",
+            "requestedContracts":[
+            {
+                "signature":"SIGNATURE_OF_REQUESTED_METHOD",
+                "filename":"FILE_TO_STORE_THE_CONTRACT"
+            }
+            ]
+        }
+```
 * report, to generate a output that can be read by the report application.    
 ```"report":{"path":"PATH_TO_FOLDER"}```
 
