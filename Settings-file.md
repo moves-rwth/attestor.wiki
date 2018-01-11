@@ -54,10 +54,10 @@ This setting corresponds to a program analysis on an empty heap **without any ab
 
 * user-defined contracts 
   ```
-        "contracts":{
-            "path":"PATH_TO_YOUR_CONTRACT_FILES",
-            "files":["FILENAME_1","FILENAME_2"],
-        },
+  "contracts":{
+       "path":"PATH_TO_YOUR_CONTRACT_FILES",
+       "files":["FILENAME_1","FILENAME_2"],
+  },
   ```
 Whenever the analysis finds a precondition which is specified in the contracts, it will apply the given postconditions instead of analysing the method. You can combine this with the output option "contracts" to analyse expensive methods only once.
 
@@ -81,15 +81,15 @@ Possible options are:
 ```"grammar":{"path":"PATH_TO_FOLDER","folder":"FOLDER_FOR_GRAMMAR"}```
 * contracts, to generate json files containing (some) generated contracts for reuse
 ```
-      "contracts":{
-            "path":"PATH_TO_FOLDER",
-            "requestedContracts":[
+"contracts":{
+      "path":"PATH_TO_FOLDER",
+      "requestedContracts":[
             {
                 "signature":"SIGNATURE_OF_REQUESTED_METHOD",
                 "filename":"FILE_TO_STORE_THE_CONTRACT"
             }
-            ]
-        }
+        ]
+}
 ```
 * report, to generate a output that can be read by the report application.    
 ```"report":{"path":"PATH_TO_FOLDER"}```
