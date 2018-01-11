@@ -81,7 +81,7 @@ Possible options are:
 ```"grammar":{"path":"PATH_TO_FOLDER","folder":"FOLDER_FOR_GRAMMAR"}```
 * contracts, to generate json files containing (some) generated contracts for reuse
 ```
-"contracts":{
+"contractsForReuse":{
       "path":"PATH_TO_FOLDER",
       "requestedContracts":[
             {
