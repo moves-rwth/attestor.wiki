@@ -91,8 +91,8 @@ Possible options are:
         ]
 }
 ```
-* report, to generate a output that can be read by the report application.    
-```"report":{"path":"PATH_TO_FOLDER"}```
+* report, to produce a output for the report application.    
+```"report":{}```
 
 Note that you may specify a default path by 
 ```"defaultPath":"YOUR_DEFAULT_PATH"```
