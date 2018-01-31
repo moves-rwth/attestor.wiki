@@ -102,6 +102,7 @@ Filling this section is *completely optional*. Possible options are:
  If this option in enabled, analysis will additionally consider the index of nonterminals. Note that running attestor in the indexed mode can handle both indexed and non-indexed nonterminals, but causes some overhead. For an example of a case study running in indexed mode see the [AVL tree case study](https://github.com/moves-rwth/attestor-examples/tree/master/avltree).
  * ```aggressiveAbstractionThreshold : INT_VALUE```, **default: 13**, Once a state of this size is reached, the ```abstractionDistance``` for this state is set to 0.
  * ```stateSpacePostProcessing : BOOL_VALUE```, **default: true**, Specifies whether final heap states are collapsed in an advanced way, i.e. by checking if one covers another (w.r.t. their language).
+ * ```collapseRules : BOOL_VALUE```, **default: true**, Specifies whether external nodes of rules are allowed to be  collapsed before applying abstraction.
 
 
 
