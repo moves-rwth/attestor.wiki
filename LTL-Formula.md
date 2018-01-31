@@ -21,32 +21,23 @@ For formulating the program specification attestor supports LTL formulae (which 
 Supported atomic propositions <atomicprop> are
 
 ```
-<atomicprop> ::= "{" "tree" "}"*
-	    | "{" "btree" "}"*
-	    | "{" "sll" "}"*
-	    | "{" "dll" "}"*
+<atomicprop> ::= "{" "L(" <NT> ")" "}"
 	    | "{" "visited" "}"
 	    | "{" "visited(" <variable> ")" "}"
 	    | "{" "identicNeighbours" "}"
 	    | "{" "isReachable(" <variable> "," <variable> ")" "}"
-	    | "{" "isReachable(" <variable> "," <variable> "," <selectorList> ")" "}"*
 	    | "{" "terminated" "}"
 	    | "{" <var> " == " <var> "}"
 	    | "{" <var> " != " <var> "}"
-    * not supported yet
 ```
 
-where `<variable>` is a Java program variable, i.e. build from lower- and upper-case letters, numbers, "_" and "$", `<selectorList>` is a []-enclosed comma-seprated list of fields and `<var>` is a variable.
+where `<variable>` is a Java program variable, i.e. build from lower- and upper-case letters, numbers, "_" and "$", `<selectorList>` is a []-enclosed comma-seprated list of fields and `<var>` is a variable, possibly followed a sequence of fields and `<NT>` is the identifier of a nonterminal defined in the input graph grammar.
 
 We describe the atomic propositions in detail:
- - ```tree```, the heap consists of a tree only
- - ```btree```, the heap consists of a binary tree only 
- - ```sll```, the heap consists of a singly-linked list only
- - ```dll```, the heap consists of a doubly-linked list only
+ - ```L( <NT> )```, the heap consists of a shape contained in the language of the nonterminal only
  - ```visited```, all heap objects have been visited
  - ```visited( <variable> )```, all heap objects have been visited by the specified variable
  - ```identicNeighbours```, the neighbourhood of each heap object is preserved
  - ```isReachable( <variable> , <variable> )```, the second variable is reachable (by following arbitrary fields) from the first one
-- ```isReachable( <variable> , <variable>, <selList> )```, the second variable is reachable from the first one by following  fields from <selList> only
  - ```terminated```, the current state is final
  - ```<variable> == <variable>``` (```<variable> != <variable>```), the specified variables refer to the same (a different) object
