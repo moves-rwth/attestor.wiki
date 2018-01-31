@@ -74,42 +74,7 @@ In this section the output behaviour of attestor is set. Its skeleton is the fol
 
 Filling this section is *completely optional*. If it is left empty, no output (except from a textual analysis summary) will be generated.
 Possible options are:
-
-* statespace, to generate a html file of the generated state space and of all states in it, so that you can explore it.  
- ```"stateSpace":{"path":"PATH_TO_STATESPACE_FOLDER", "folder":"NAME_OF_STATESPACE_FOLDER"}```
-* grammar, to generate a html file containing the grammar (Use this to check whether the grammar looks as you expected).    
-```"grammar":{"path":"PATH_TO_FOLDER","folder":"FOLDER_FOR_GRAMMAR"}```
-* contracts, to generate json files containing (some) generated contracts for reuse
-```
-"contractsForReuse":{
-      "path":"PATH_TO_FOLDER",
-      "requestedContracts":[
-            {
-                "signature":"SIGNATURE_OF_REQUESTED_METHOD",
-                "filename":"FILE_TO_STORE_THE_CONTRACT"
-            }
-        ]
-}
-```
-* report, to produce a output for the report application.    
-```"report":{}```
-
-Note that you may specify a default path by 
-```"defaultPath":"YOUR_DEFAULT_PATH"```
-that relieves you from providing  each path separately. The default path is overridden by any specific path you define.  
-
-You can also use the predefined folder names instead of specifying them yourself.
-
-
-***
-**For debugging purpose only**
-
-* customHCs, to generate an html file containing debug HCs    
-```"customHCs":{"path":"PATH_TO_FOLDER","folder":"FOLDER_FOR_HCS"}```
-
-The list of debug HCs is tracked in the output settings and filled with output settings' method:
-```addCustomHc(String label, HeapConfiguration hc)```
-
+ * ```"enabled" : BOOLEAN_VALUE```, **default: false**
 
 ### Options
 Properties that influence the state space generation, such as abstraction strategies or abort criteria, are settled here. 
