@@ -1,1 +1,0 @@
-This page explains the frequently used vocabulary within Attestor.
