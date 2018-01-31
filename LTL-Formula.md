@@ -1,4 +1,4 @@
-For formulating the program specification attestor supports LTL formulae (which are then transformed into positive normal form). They are build from the following grammar (given in BNF):
+For formulating the program specification, attestor supports LTL formulae (which are then transformed into positive normal form). They are built from the following grammar (given in BNF):
 
 ```
 <ltlform> ::= <stateform> 
@@ -31,7 +31,7 @@ Supported atomic propositions <atomicprop> are
 	    | "{" <var> " != " <var> "}"
 ```
 
-where `<variable>` is a Java program variable, i.e. build from lower- and upper-case letters, numbers, "_" and "$", `<selectorList>` is a []-enclosed comma-seprated list of fields and `<var>` is a variable, possibly followed a sequence of fields and `<NT>` is the identifier of a nonterminal defined in the input graph grammar.
+where `<variable>` is a Java program variable, i.e. built from lower- and upper-case letters, numbers, "_" and "$", `<selectorList>` is a []-enclosed comma-separated list of fields and `<var>` is a variable, possibly followed a sequence of fields and `<NT>` is the identifier of a nonterminal defined in the input graph grammar.
 
 We describe the atomic propositions in detail:
  - ```L( <NT> )```, the heap consists of a shape contained in the language of the nonterminal only
