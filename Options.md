@@ -31,13 +31,13 @@ The following options give you some possibilities to regulate this:
 * ```aggressiveAbstractionThreshold : INT_VALUE```, **default: 13**, Once a state of this size is reached, the ```abstractionDistance``` for this state is set to 0.
  * ```stateSpacePostProcessing : BOOL_VALUE```, **default: true**, Specifies whether final heap states are collapsed in an advanced way, i.e. by checking if one covers another (w.r.t. their language).
 
-## Mode
+## Options concerning the type of grammar
 Attestor supports different variants of grammars. The following options let you specify what you need for your case study:
 * ```"indexedMode" : BOOL_VALUE```, **default: false**
  If this option in enabled, analysis will additionally consider the index of nonterminals. Note that running attestor in the indexed mode can handle both indexed and non-indexed nonterminals, but causes some overhead. For an example of a case study running in indexed mode see the [AVL tree case study](https://github.com/moves-rwth/attestor-examples/tree/master/avltree).
  * ```collapseRules : BOOL_VALUE```, **default: true**, Specifies whether external nodes of rules are allowed to be  collapsed before applying abstraction.
 
-## Heap Organisation
+## Options concerning the heap organisation
 Attestor has the possibility to clean the heap during analysis. In general, turning them on can considerably shrink 
 the generated heaps, but it might make it more difficult to follow the execution of the program through the stateSpace.
  * ```"garbageCollection" : BOOLEAN_VALUE```, **default: false**
