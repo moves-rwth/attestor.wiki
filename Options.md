@@ -28,7 +28,7 @@ The following options give you some possibilities to regulate this:
  This value specifies the size of the neighbourhood of each variable, that is *not* considered for abstraction. A value of 1 e.g. means, that the subgraph reachable in 1 step from a variable, is not abstracted.
  * ```"aggressiveNullAbstraction" : BOOL_VALUE```, **default: true**
  Specifies whether the neighbourhood (reachable in as many steps as specified by ```abstractionDistance```)  of ```null``` not considered for abstraction is set to 0 (regardless of the ``àbstractionDistance```value).
- * ```stateSpacePostProcessing : BOOL_VALUE```, **default: true**, Specifies whether final heap states are collapsed in an advanced way, i.e. by checking if one covers another (w.r.t. their language).
+ * ```stateSpacePostProcessing : BOOL_VALUE```, **default: false**, Specifies whether final heap states are collapsed in an advanced way, i.e. by checking if one covers another (w.r.t. their language).
 
 ## Options concerning the type of grammar
 Attestor supports different variants of grammars. The following options let you specify what you need for your case study:
