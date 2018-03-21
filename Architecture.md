@@ -18,8 +18,17 @@ Hence, phase `Parsing Inputs` actually consists of the following phases:
 * Parse [[initial states|Glossary#initial-state]]
 * Parse [[contracts|Glossary#contract]]
 
-
 #### Marking Generation
+
+Some [[LTL specifications|Glossary#linear-temporal-logic]] require that [[nodes|Glossary#node]] in a [[program state|Glossary#program-state]] are tracked along sequences of states. 
+
+For example, to prove that every node is eventually visited by a [[variable|Glossary#variable-edge]] `x`, we fix an arbitrary node in an [[initial state|Glossary#initial-state]] and track it along all sequences leading to termination. Whenever variable `x` equals that  tracked node in a state, a corresponding [[atomic proposition|Glossary#atomic-proposition]] `{visited(x)}` is assigned to that state.
+
+Notice that we have to fix an _arbitrary_ node in the above example. 
+In other words, we have to consider all variants of the initial states in which different nodes have been fixed.
+Nodes are fixed by a [[marking|Glossary#marking]], i.e. a special variable that is never accessed by the program and that is attached to the node that should be fixed. The marking generation phase is responsible for computing the set of all initial states with different markings. 
+Actual markings are determined by the atomic propositions occurring in supplied LTL specifications.
+ 
 
 #### Grammar & Abstraction Preprocessing
 
