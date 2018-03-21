@@ -4,6 +4,7 @@
 * [[System Requirements|Home#system-requirements]]
 * [[Installation|Home#installation]]
 * [[Quickstart|Quickstart]]
+* [[Examples|Home#examples]]
 * [[Command Line Options|Command-Line-Options]]
 * [[Detailed Walkthrough|Walkthrough]]
 * [[LTL Specification Syntax|LTL-Specifications]]
