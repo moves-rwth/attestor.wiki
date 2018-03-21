@@ -4,9 +4,9 @@
 
 * [[What is Attestor?|Home#what-is-attestor]]
 * [[System Requirements|Home#system-requirements]]
+* [[Reproducing Benchmarks|Home#reproducing-benchmarks]] (without installation)
 * [[Installation|Home#installation]]
 * [[Getting Started|Home#getting-started]]
-* [[Examples|Home#examples]]
 * [[Troubleshooting|Troubleshooting]]
 
 ### Documentation
@@ -36,6 +36,18 @@ The following software has to be installed prior to the installation of Attestor
 - [Apache Maven][4]
 - (Windows) Since Attestor uses [soot][13], please make sure that rt.jar is in your CLASSPATH.
 
+# Reproducing Benchmarks
+
+     (Unix-based operating systems)
+     $ git clone https://github.com/moves-rwth/attestor-examples.git
+     $ chmod +x run.sh
+     $ ./run.sh
+     
+     (All operating systems)
+     $ git clone https://github.com/moves-rwth/attestor-examples.git
+     $ mvn clean install exec:exec@run
+
+Given the [[system requirements|Home#system-requirements]], no installation of Attestor is required to reproduce and comprehend previously reported benchmark results. We collect all benchmarks in a [separate repository](https://github.com/moves-rwth/attestor-examples) including auxiliary scripts to install, run and evaluate all benchmarks. Please confer the documentation in the [benchmark repository](https://github.com/moves-rwth/attestor-examples) for further details.
 
 # Installation
 
@@ -55,11 +67,13 @@ To execute Attestor, it suffices to run
 
      $ java -jar attestor-<VERSION>-jar-with-dependencies.jar 
 
-from within the `target` directory. Since the above jar file contains all dependencies, it is safe to rename it and move the file to a more convenient directory.
+from within the `target` directory. 
+This should display a help page explaining all available [[command line options|Glossary#Command-Line-Options]].
+Since the above jar file contains all dependencies, it is safe to rename it and move the file to a more convenient directory.
 
-# Examples
+Detailed step-by-step instructions on using Attestor to analyze Java programs are found on the [[detailed walkthrough page|Walkthrough]].
 
-We maintain a collection of running examples (including source code, user-defined graph grammars, and configuration files) in a [separate repository](https://github.com/moves-rwth/attestor-examples). Please confer the documentation in the examples repository for further details.
+Furthermore, we maintain a collection of running examples (including source code, user-defined graph grammars, and configuration files) in a [separate repository](https://github.com/moves-rwth/attestor-examples). All of these examples can be directly executed using provided auxiliary scripts. Please confer the documentation in the examples repository for further details.
 
 # People
 
