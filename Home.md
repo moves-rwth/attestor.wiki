@@ -6,7 +6,7 @@
 * [[Quickstart|Quickstart]]
 * [[Command Line Options|Command-Line-Options]].
 * [[LTL Specification Syntax|LTL-Specifications]]
-* [[Glossary|Glossary]] explaining the most important terms regarding the underlying theory as well as implementation details.
+* [[Glossary|Glossary]]
 
 # What is Attestor?
 
