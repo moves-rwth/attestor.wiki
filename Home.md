@@ -44,3 +44,21 @@ The following software has to be installed prior to the installation of Attestor
     $ mvn install
 
 Please note that the installation requires an internet connection as maven will install additional dependencies.
+
+
+[1]: https://moves-rwth.github.io/attestor/doc/
+[2]: https://github.com/moves-rwth/attestor-examples/tree/stable
+[3]: http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+[4]: http://maven.apache.org/
+[5]: https://arxiv.org/abs/1705.03754
+[6]: https://link.springer.com/chapter/10.1007/978-3-662-54434-1_23
+[7]: https://link.springer.com/article/10.1007/s10703-015-0236-1
+[8]: http://www.sciencedirect.com/science/article/pii/S0167642313002967
+[9]: https://link.springer.com/chapter/10.1007/978-3-319-26529-2_6
+[10]: https://link.springer.com/chapter/10.1007/978-3-319-09108-2_4
+[11]: https://en.wikipedia.org/wiki/Shape_analysis_(program_analysis)
+[12]: https://en.wikipedia.org/wiki/Graph_rewriting
+[13]: https://github.com/Sable/soot
+[14]: https://github.com/moves-rwth/attestor-examples/tree/archetype
+[15]: https://github.com/moves-rwth/attestor/wiki/Running-Attestor-from-the-command-line
+[16]: https://github.com/moves-rwth/attestor/wiki/Settings-file
