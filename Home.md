@@ -48,9 +48,11 @@ Please note that the installation requires an internet connection as maven will 
 
 # Examples
 
+We maintain a collection of running examples (including source code, user-defined graph grammars, and configuration files) in a [separate repository](https://github.com/moves-rwth/attestor-examples). Please confer the documentation in the examples repository for further details.
+
 # People
 
-Attestor is developed at the Chair for Software Modeling and Verification at RWTH Aachen University by
+Attestor is developed at the [Chair for Software Modeling and Verification](https://moves.rwth-aachen.de/) at [RWTH Aachen University](http://www.rwth-aachen.de/) by
 
 * [Christoph Matheja](http://moves.rwth-aachen.de/people/cmatheja/)
 * Hannah Arndt
