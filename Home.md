@@ -46,6 +46,17 @@ Please note that the installation requires an internet connection as maven will 
 
 # Getting Started
 
+After installation, an executable jar file is created in the directory `target` within the cloned repository. The name of executable jar is of the form 
+
+     attestor-<VERSION>-jar-with-dependencies.jar 
+
+where `<VERSION>` is the previously cloned version of the Attestor repository.
+To execute Attestor, it suffices to run
+
+     $ java -jar attestor-<VERSION>-jar-with-dependencies.jar 
+
+from within the `target` directory. Since the above jar file contains all dependencies, it is safe to rename it and move the file to a more convenient directory.
+
 # Examples
 
 We maintain a collection of running examples (including source code, user-defined graph grammars, and configuration files) in a [separate repository](https://github.com/moves-rwth/attestor-examples). Please confer the documentation in the examples repository for further details.
