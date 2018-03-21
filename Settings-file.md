@@ -2,6 +2,8 @@ A settings file, commonly ending with the suffix `.attestor`, is a collection of
 Settings files may contain all [[command line options|Command-Line-Options]] except from `--load`, where each line of the settings file must contain at most one options, i.e. empty lines are permitted.
 Furthermore, lines starting with '#' are comments and thus ignored.
 
+A collection of settings files is found in the [examples repository](https://github.com/moves-rwth/attestor-examples).
+
 ## Example file
 
         # Benchmark: DLL reversal
