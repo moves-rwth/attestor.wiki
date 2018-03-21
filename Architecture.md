@@ -34,6 +34,8 @@ Actual markings are determined by the atomic propositions occurring in supplied 
 
 #### State Space Generation
 
+![State space generation loop](https://raw.githubusercontent.com/moves-rwth/attestor/site/states-space-generation.png)
+
 #### Model Checking
 
 #### Counterexample Generation
