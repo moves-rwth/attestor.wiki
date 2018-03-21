@@ -35,13 +35,36 @@ Furthermore, supported atomic propositions `<atomicprop>` are given by the follo
 
 where `<variable>` is a Java program variable, i.e. built from lower- and upper-case letters, numbers, "_" and "$", `<selectorList>` is a []-enclosed comma-separated list of fields and `<var>` is a variable, possibly followed a sequence of fields and `<NT>` is the identifier of a nonterminal defined in the input graph grammar.
 
-Let us go through the atomic propositions in more detail:
+Let us go through the atomic propositions in more detail.
 
- - ```L( <NT> )```: The heap consists exactly of a shape contained in the [[language|Glossary#heap-language]] of  [[nonterminal|Glossary#nonterminal]] `<NT>` only.
- - ```visited```: On all paths through the [[state space|Glossary#state-space]], all [[nodes|Glossary#node]] in an [[initial heap|Glossary#initial-state]] are eventually accessed by some variable. This atomic proposition triggers the generation of [[markings|Glossary#marking]]. The atomic proposition `visited` is assigned to a state, whenever there is some variable that is attached to the marked node.
- - ```visited( <variable> )```: On all paths through the [[state space|Glossary#state-space]], all [[nodes|Glossary#node]] in an [[initial heap|Glossary#initial-state]] are eventually accessed by variable `<variable>`. This atomic proposition triggers the generation of [[markings|Glossary#marking]]. The atomic proposition `visited(<variable>)` is assigned to a state, whenever variable `<variable>` is attached to the marked node.
- - ```identicNeighbours```: On all paths through the [[state space|Glossary#state-space]], the neighbourhood of all [[nodes|Glossary#node]] in an [[initial heap|Glossary#initial-state]], i.e. its direct successors and predecessors, is the same as in the initial heap.  This atomic proposition triggers the generation of [[markings|Glossary#marking]]. The atomic proposition `identicNeighbours` is assigned to a state, whenever the neighbourhood of the marked node coincides with the neighbourhood of the node in the initial heap.
- - ```isReachable( <variable> , <variable> )```: The second variable is reachable from the first variable by following arbitrary [[selectors|Glossary#selector]] in the heap.
- - ```terminated```: Program execution has terminated in the current state.
- - ```<variable> == <variable>```: The two supplied variables are attached to the same node in the current state.
-- ```<variable> != <variable>```): The two supplied variables are not attached to the same node in the current state.
+#### ```L( <NT> )```
+
+ The heap consists exactly of a shape contained in the [[language|Glossary#heap-language]] of  [[nonterminal|Glossary#nonterminal]] `<NT>` only.
+
+#### ```visited```
+
+On all paths through the [[state space|Glossary#state-space]], all [[nodes|Glossary#node]] in an [[initial heap|Glossary#initial-state]] are eventually accessed by some variable. This atomic proposition triggers the generation of [[markings|Glossary#marking]]. The atomic proposition `visited` is assigned to a state, whenever there is some variable that is attached to the marked node.
+
+#### ```visited( <variable> )```
+
+On all paths through the [[state space|Glossary#state-space]], all [[nodes|Glossary#node]] in an [[initial heap|Glossary#initial-state]] are eventually accessed by variable `<variable>`. This atomic proposition triggers the generation of [[markings|Glossary#marking]]. The atomic proposition `visited(<variable>)` is assigned to a state, whenever variable `<variable>` is attached to the marked node.
+
+#### ```identicNeighbours```
+
+On all paths through the [[state space|Glossary#state-space]], the neighbourhood of all [[nodes|Glossary#node]] in an [[initial heap|Glossary#initial-state]], i.e. its direct successors and predecessors, is the same as in the initial heap.  This atomic proposition triggers the generation of [[markings|Glossary#marking]]. The atomic proposition `identicNeighbours` is assigned to a state, whenever the neighbourhood of the marked node coincides with the neighbourhood of the node in the initial heap.
+
+#### ```isReachable( <variable> , <variable> )```
+
+The second variable is reachable from the first variable by following arbitrary [[selectors|Glossary#selector]] in the heap.
+
+#### ```terminated``` 
+
+Program execution has terminated in the current state.
+
+#### ```<variable> == <variable>```
+
+The two supplied variables are attached to the same node in the current state.
+
+#### ```<variable> != <variable>```
+
+The two supplied variables are not attached to the same node in the current state.
