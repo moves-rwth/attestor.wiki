@@ -32,6 +32,10 @@ Actual markings are determined by the atomic propositions occurring in supplied 
 
 #### Grammar & Abstraction Preprocessing
 
+Depending on the [[atomic propositions|Glossary#atomic-proposition]] which occur in supplied [[LTL specifications|Glossary#linear-temporal-logic]], we first perform [[grammar refinement|Glossary#grammar-refinement]].
+After that, the abstraction preprocessing phase computes the actual transformers used in the [[state space generation algorithm|Glossary#state-space-generation]], i.e. [[canonicalization|Glossary#canonicalization]],
+ [[materialization|Glossary#materialization]], garbage collection, assignment of atomic propositions, etc.
+
 #### State Space Generation
 
 ![State space generation loop](https://raw.githubusercontent.com/moves-rwth/attestor/site/states-space-generation.png)
