@@ -1,5 +1,3 @@
-# Overview
-
 Attestor is organized in _phases_ which are executed one after the other; each phase taking as an input the output of previous phases.
 The following picture illustrates the main components of Attestor in which several phases are grouped into one.
 
