@@ -1,4 +1,8 @@
-For formulating the program specification, attestor supports LTL formulae (which are then transformed into positive normal form). They are built from the following grammar (given in BNF):
+Specifications in Attestor are written as logical formulas in [[linear temporal logic|Glossary#Glossary#linear-temporal-logic]] for a set of [[atomic propositions|Glossary#atomic-proposition]] which is specialized for analyzing pointer programs. A specification is passed to Attestor via the command-line option `--model-checking` ([[link|Command-Line-Options#--model-checking--mc-ltl_formula]]).
+
+# Syntax
+
+The syntax of formulas accepted by Attestor is given by the following context-free grammar:
 
 ```
 <ltlform> ::= <stateform> 
@@ -41,3 +45,5 @@ We describe the atomic propositions in detail:
  - ```isReachable( <variable> , <variable> )```, the second variable is reachable (by following arbitrary fields) from the first one
  - ```terminated```, the current state is final
  - ```<variable> == <variable>``` (```<variable> != <variable>```), the specified variables refer to the same (a different) object
+
+# Examples
