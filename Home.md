@@ -54,10 +54,10 @@ We maintain a collection of running examples (including source code, user-define
 
 Attestor is developed at the [Chair for Software Modeling and Verification](https://moves.rwth-aachen.de/) at [RWTH Aachen University](http://www.rwth-aachen.de/) by
 
-* [Christoph Matheja](http://moves.rwth-aachen.de/people/cmatheja/)
-* Hannah Arndt
-* [Christina Jansen](http://moves.rwth-aachen.de/people/cjansen/)
-* [Thomas Noll](https://moves.rwth-aachen.de/people/noll/)
+* [Christoph Matheja](http://moves.rwth-aachen.de/people/cmatheja/),
+* Hannah Arndt,
+* [Christina Jansen](http://moves.rwth-aachen.de/people/cjansen/), and
+* [Thomas Noll](https://moves.rwth-aachen.de/people/noll/).
 
 # Publications 
 
