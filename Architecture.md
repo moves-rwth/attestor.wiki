@@ -42,10 +42,28 @@ After that, the abstraction preprocessing phase computes the actual transformers
 
 #### Model Checking
 
+The model checking phase attempts to verify every supplied [[LTL specification|Glossary#linear-temporal-logic]] for the previously generated [[state space|Glossary#state-space]].
+For each specification, there are three possible outcomes:
+
+* The specification is satisfied.
+* The specification is violated. 
+* The [[state space generation|Glossary#state-space-generation]] was prematurely aborted, e.g. by exceeding a threshold. In this case, it is unknown whether a specification holds. 
+
 #### Counterexample Generation
+
+If a previously checked [[LTL specification|Glossary#linear-temporal-logic]] is violated, a (potentially [[spurious|Glossary#spurious-counterexample]]) [[counterexample|Glossary#counterexample]] is generated.
+Furthermore, it is possibly to verify that a counterexample is **not** spurious and obtain a concrete input triggering a violation of the specification in question.
 
 #### Output 
 
-#### Attestor API
+The output of Attestor consists of 
 
-#### Frontend
+1. the abstract [[state space|Glossary#state-space]] obtained during [[state space generation|Glossary#state-space-generation]],
+2. [[contracts|Glossary#contract]] generated for all methods encountered during state space generation,
+3. the model checking results for all supplied [[LTL specification|Glossary#linear-temporal-logic]], i.e. satisfied, violated and a [[counterexample|Glossary#counterexample]], or unknown.
+
+#### API & Frontend
+
+The Attestor API gives access to the [[state space|Glossary#state-space]], generated [[contracts|Glossary#contract], [[model checking|Glossary#model-checking]] results, [[counterexamples|Glossary#counterexample]], execution times for all phases, and the sizes of generated state spaces.
+
+The Attestor frontend allows graphical exploration of state spaces, counterexamples, contracts, and supplied [[grammars|Glossary#hyperedge-replacement-grammars]].
