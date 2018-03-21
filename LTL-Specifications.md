@@ -1,4 +1,4 @@
-Specifications in Attestor are written as logical formulas in [[linear temporal logic|Glossary#Glossary#linear-temporal-logic]] for a set of [[atomic propositions|Glossary#atomic-proposition]] which is specialized for analyzing pointer programs. A specification is passed to Attestor via the command-line option `--model-checking` ([[link|Command-Line-Options#--model-checking--mc-ltl_formula]]).
+Specifications in Attestor are written as logical formulas in [[linear temporal logic|Glossary#linear-temporal-logic]] for a set of [[atomic propositions|Glossary#atomic-proposition]] which is specialized for analyzing pointer programs. A specification is passed to Attestor via the command-line option `--model-checking` ([[link|Command-Line-Options#--model-checking--mc-ltl_formula]]).
 
 # Syntax
 
