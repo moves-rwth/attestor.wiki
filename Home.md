@@ -1,8 +1,8 @@
 # Contents
 
-* [[What is Attestor?|Overview#what-is-attestor]]
-* [[System Requirements|Overview#system-requirements]]
-* [[Installation|Overview#installation]]
+* [[What is Attestor?|Home#what-is-attestor]]
+* [[System Requirements|Home#system-requirements]]
+* [[Installation|Home#installation]]
 * [[Quickstart|Quickstart]]
 * [[Command Line Options|Command-Line-Options]].
 * [[LTL Specification Syntax|LTL-Specifications]]
