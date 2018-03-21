@@ -2,27 +2,27 @@ Specifications in Attestor are written as logical formulas in [[linear temporal 
 
 # Syntax
 
-The syntax of formulas accepted by Attestor is given by the following context-free grammar:
+The syntax of formulas accepted by Attestor is given by the context-free grammar below:
 
 ```
 <ltlform> ::= <stateform> 
-		| "X" <ltlform>
-                | "G" <ltlform>
-                | "F" <ltlform>
+		| "X" <ltlform>                        # the formula holds in the next state
+                | "G" <ltlform>                        # the formula globally holds
+                | "F" <ltlform>                        # the formula eventually holds
 		| <term>
-		| "(" <ltlform> "U" <ltlform> ")"
-		| "(" <ltlform> "R" <ltlform> ")"
-                | "(" <ltlform> "->" <ltlform> ")"
+		| "(" <ltlform> "U" <ltlform> ")"      # the left formula holds until eventually the right formula holds
+		| "(" <ltlform> "R" <ltlform> ")"      # the right formula holds until the left formula becomes true
+                | "(" <ltlform> "->" <ltlform> ")"     # the left formula implies the right formula
 	
-<stateform> ::= "!" <ltlform> 
-		| "(" <ltlform> "&" <ltlform> ")"
-		| "(" <ltlform> "|" <ltlform> ")"
+<stateform> ::= "!" <ltlform>                          # negation 
+		| "(" <ltlform> "&" <ltlform> ")"      # conjunction
+		| "(" <ltlform> "|" <ltlform> ")"      # disjunction
 <term> ::= "true"
 	        | "false"	
 		| <atomicprop>
 ```
 
-Supported atomic propositions <atomicprop> are
+Furthermore, supported atomic propositions `<atomicprop>` are given by the following context-free grammar
 
 ```
 <atomicprop> ::= "{" "L(" <NT> ")" "}"
@@ -37,13 +37,13 @@ Supported atomic propositions <atomicprop> are
 
 where `<variable>` is a Java program variable, i.e. built from lower- and upper-case letters, numbers, "_" and "$", `<selectorList>` is a []-enclosed comma-separated list of fields and `<var>` is a variable, possibly followed a sequence of fields and `<NT>` is the identifier of a nonterminal defined in the input graph grammar.
 
-We describe the atomic propositions in detail:
- - ```L( <NT> )```, the heap consists of a shape contained in the language of the nonterminal only
- - ```visited```, all heap objects have been visited
- - ```visited( <variable> )```, all heap objects have been visited by the specified variable
+Let us go through the atomic propositions in more detail:
+
+ - ```L( <NT> )```: The heap consists exactly of a shape contained in the [[language|Glossary#heap-language]] of  [[nonterminal|Glossary#nonterminal]] `<NT>` only.
+ - ```visited```: On all paths through the [[state space|Glossary#state-space]], all [[nodes|Glossary#node]] in an [[initial heap|Glossary#initial-state]] are eventually accessed by some variable. This atomic proposition triggers the generation of [[markings|Glossary#marking]]. The atomic proposition `visited` is assigned to a state, whenever there is some variable that is attached to the marked node.
+ - ```visited( <variable> )```: On all paths through the [[state space|Glossary#state-space]], all [[nodes|Glossary#node]] in an [[initial heap|Glossary#initial-state]] are eventually accessed by variable `<variable>`. This atomic proposition triggers the generation of [[markings|Glossary#marking]]. The atomic proposition `visited(<variable>)` is assigned to a state, whenever variable `<variable>` is attached to the marked node.
  - ```identicNeighbours```, the neighbourhood of each heap object is preserved
  - ```isReachable( <variable> , <variable> )```, the second variable is reachable (by following arbitrary fields) from the first one
- - ```terminated```, the current state is final
+ - ```terminated```: Program execution has terminated in the current state.
  - ```<variable> == <variable>``` (```<variable> != <variable>```), the specified variables refer to the same (a different) object
 
-# Examples
