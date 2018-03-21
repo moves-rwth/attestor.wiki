@@ -15,6 +15,7 @@ The syntax of formulas accepted by Attestor is given by the context-free grammar
 <stateform> ::= "!" <ltlform>                          # negation 
 		| "(" <ltlform> "&" <ltlform> ")"      # conjunction
 		| "(" <ltlform> "|" <ltlform> ")"      # disjunction
+
 <term> ::= "true"
 	        | "false"	
 		| <atomicprop>
