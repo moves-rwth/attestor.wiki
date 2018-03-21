@@ -5,14 +5,14 @@
 * [[What is Attestor?|Home#what-is-attestor]]
 * [[System Requirements|Home#system-requirements]]
 * [[Installation|Home#installation]]
-* [[Getting Started|Getting Started]]
+* [[Getting Started|Home#getting-started]]
 * [[Examples|Home#examples]]
 * [[Troubleshooting|Troubleshooting]]
 
 ### Documentation
 
-* [[Command Line Options|Command-Line-Options]]
 * [[Detailed Walkthrough|Walkthrough]]
+* [[Command Line Options|Command-Line-Options]]
 * [[LTL Specification Syntax|LTL-Specifications]]
 * [[Graphical User Interface|Graphical-User-Interface]]
 * [[Architecture|Architecture]]
@@ -43,6 +43,10 @@ The following software has to be installed prior to the installation of Attestor
     $ mvn install
 
 Please note that the installation requires an internet connection as maven will install additional dependencies.
+
+# Getting Started
+
+# Examples
 
 # People
 
