@@ -13,7 +13,7 @@ All of these inputs are parsed in their own phase.
 Hence, phase `Parsing Inputs` actually consists of the following phases:
 
 * Command line interface
-* Parse Java jrogram 
+* Parse Java program 
 * Parse [[grammar|Glossary#hyperedge-replacement-grammar]]
 * Parse [[initial states|Glossary#initial-state]]
 * Parse [[contracts|Glossary#contract]]
