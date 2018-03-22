@@ -57,6 +57,8 @@ The following software has to be installed prior to the installation of Attestor
 
 # Reproducing Benchmarks
 
+We distribute executable bundles consisting of the latest stable Attestor version together will all benchmarks on [maven central](https://mvnrepository.com/artifact/de.rwth.i2/attestor-examples). To run benchmarks on the latest version of Attestor, pease proceed as follows:
+
      (Unix-based operating systems)
      $ git clone https://github.com/moves-rwth/attestor-examples.git
      $ chmod +x run.sh
@@ -69,6 +71,8 @@ The following software has to be installed prior to the installation of Attestor
 Given the [[system requirements|Home#system-requirements]], no installation of Attestor is required to reproduce and comprehend previously reported benchmark results. We collect all benchmarks in a [separate repository](https://github.com/moves-rwth/attestor-examples) including auxiliary scripts to install, run and evaluate all benchmarks. Please confer the documentation in the [benchmark repository](https://github.com/moves-rwth/attestor-examples) for further details.
 
 # Installation
+
+We distribute executable `.jar` files of stable Attestor releases on [maven central](https://mvnrepository.com/artifact/de.rwth.i2/attestor). To install the latest version of Attestor, please proceed as follows: 
 
     $ git clone https://github.com/moves-rwth/attestor.git
     $ mvn install
