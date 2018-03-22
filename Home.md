@@ -13,9 +13,12 @@
 
 * [[Detailed Walkthrough|Walkthrough]]
 * [[Command Line Options|Command-Line-Options]]
+* [[Architecture|Architecture]]
 * [[LTL Specification Syntax|LTL-Specifications]]
 * [[Graphical User Interface|Graphical-User-Interface]]
-* [[Architecture|Architecture]]
+* [[Writing Graph Grammars|Writing-Graph-Grammars]]
+* [[Writing Heap Configurations|Writing-Heap-Configurations]]
+* [[Writing Contracts|Writing-Contracts]]
 * [[Glossary|Glossary]]
 
 ### People and Publications
