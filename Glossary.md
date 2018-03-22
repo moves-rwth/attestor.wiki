@@ -1,4 +1,4 @@
-**This page contains brief and mostly informal descriptions of most definitions, concepts and terminology used within Attestor. Further details are found in the [publications section](https://github.com/moves-rwth/attestor) of Attestor's documentation.**
+**This page contains brief and mostly informal descriptions of most definitions, concepts and terminology used within Attestor. Further details are found in the [[publications section|Home#publications]] of Attestor's documentation.**
 
 ### Abstract Semantics
 
