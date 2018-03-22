@@ -1,39 +1,34 @@
-![Build Status Attestor](https://travis-ci.org/moves-rwth/attestor.svg?branch=master)
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/de.rwth.i2/attestor/badge.svg)](https://maven-badges.herokuapp.com/maven-central/de.rwth.i2/attestor) 
+![Build Status Attestor](https://img.shields.io/travis/moves-rwth/attestor.svg)
+![Benchmarks Status](https://img.shields.io/travis/moves-rwth/attestor-examples.svg?label=benchmarks)
+[![Attestor on Maven Central](https://img.shields.io/maven-central/v/de.rwth.i2/attestor.svg)](https://mvnrepository.com/artifact/de.rwth.i2/attestor)
+![Languages](https://img.shields.io/github/languages/top/moves-rwth/attestor.svg)
 
 Attestor is a graph-based tool for analysing Java programs operating on dynamic data structures. It involves the generation of an abstract state space emplyoing user-supplied graph grammars. LTL model checking is then applied to the generated state space, supporting both structural and functional correctness properties. The analysis is fully automated, procedure-modular, and provides visual feedback including counterexamples in case of property violations.
-
-#### Current status of the benchmark repository:
-![Build Status Benchmarks](https://travis-ci.org/moves-rwth/attestor-examples.svg?branch=master)
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/de.rwth.i2/attestor-examples/badge.svg)](https://maven-badges.herokuapp.com/maven-central/de.rwth.i2/attestor-examples)
 
 # Contents
 
 ### Quickstart
 
-* [[What is Attestor?|Home#what-is-attestor]]
-* [[System Requirements|Home#system-requirements]]
-* [[Reproducing Benchmarks|Home#reproducing-benchmarks]] (without installation)
-* [[Installation|Home#installation]]
-* [[Getting Started|Home#getting-started]]
-* [[Troubleshooting|Troubleshooting]]
+* [What is Attestor?](#what-is-attestor)
+* [System Requirements](#system-requirements)
+* [Reproducing Benchmarks](#reproducing-benchmarks) (without installation)
+* [Installation](#installation)
+* [Getting Started](#getting-started)
+* [Troubleshooting](https://github.com/moves-rwth/attestor/wiki/Troubleshooting)
 
 ### Documentation
 
-* [[Detailed Walkthrough|Walkthrough]]
-* [[Command Line Options|Command-Line-Options]]
-* [[Architecture|Architecture]]
-* [[LTL Specification Syntax|LTL-Specifications]]
-* [[Graphical User Interface|Graphical-User-Interface]]
-* [[Writing Graph Grammars|Writing-Graph-Grammars]]
-* [[Writing Heap Configurations|Writing-Heap-Configurations]]
-* [[Writing Contracts|Writing-Contracts]]
-* [[Glossary|Glossary]]
+* [Detailed Walkthrough](https://github.com/moves-rwth/attestor/wiki/Walkthrough)
+* [Command Line Options](https://github.com/moves-rwth/attestor/wiki/Command-Line-Options)
+* [LTL Specification Syntax](https://github.com/moves-rwth/attestor/wiki/LTL-Specifications)
+* [Graphical User Interface](https://github.com/moves-rwth/attestor/wiki/Graphical-User-Interface)
+* [Architecture](https://github.com/moves-rwth/attestor/wiki/Architecture)
+* [Glossary](https://github.com/moves-rwth/attestor/wiki/Glossary)
 
 ### People and Publications
 
-* [[People|Home#people]]
-* [[Publications|Home#publications]]
+* [People](#people)
+* [Publications](#publications)
 
 # What is Attestor?
 
@@ -68,6 +63,7 @@ The following software has to be installed prior to the installation of Attestor
 
 We distribute executable bundles consisting of the latest stable Attestor version together will all benchmarks on [maven central](https://mvnrepository.com/artifact/de.rwth.i2/attestor-examples). To run benchmarks on the latest version of Attestor, pease proceed as follows:
 
+
      (Unix-based operating systems)
      $ git clone https://github.com/moves-rwth/attestor-examples.git
      $ chmod +x run.sh
@@ -77,11 +73,13 @@ We distribute executable bundles consisting of the latest stable Attestor versio
      $ git clone https://github.com/moves-rwth/attestor-examples.git
      $ mvn clean install exec:exec@run
 
-Given the [[system requirements|Home#system-requirements]], no installation of Attestor is required to reproduce and comprehend previously reported benchmark results. We collect all benchmarks in a [separate repository](https://github.com/moves-rwth/attestor-examples) including auxiliary scripts to install, run and evaluate all benchmarks. Please confer the documentation in the [benchmark repository](https://github.com/moves-rwth/attestor-examples) for further details.
+Given the [system requirements](#system-requirements), no installation of Attestor is required to reproduce and comprehend previously reported benchmark results. We collect all benchmarks in a [separate repository](https://github.com/moves-rwth/attestor-examples) including auxiliary scripts to install, run and evaluate all benchmarks.
+Please confer the documentation in the [benchmark repository](https://github.com/moves-rwth/attestor-examples) for further details.
 
 # Installation
 
 We distribute executable `.jar` files of stable Attestor releases on [maven central](https://mvnrepository.com/artifact/de.rwth.i2/attestor). To install the latest version of Attestor, please proceed as follows: 
+
 
     $ git clone https://github.com/moves-rwth/attestor.git
     $ mvn install
@@ -100,10 +98,10 @@ To execute Attestor, it suffices to run
      $ java -jar attestor-<VERSION>-jar-with-dependencies.jar 
 
 from within the `target` directory. 
-This should display a help page explaining all available [[command line options|Glossary#Command-Line-Options]].
+This should display a help page explaining all available [command line options](https://github.com/moves-rwth/attestor/wiki/Glossary#Command-Line-Options).
 Since the above jar file contains all dependencies, it is safe to rename it and move the file to a more convenient directory.
 
-Detailed step-by-step instructions on using Attestor to analyze Java programs are found on the [[detailed walkthrough page|Walkthrough]].
+Detailed step-by-step instructions on using Attestor to analyze Java programs are found on the [detailed walkthrough page](https://github.com/moves-rwth/attestor/wiki/Walkthrough).
 
 Furthermore, we maintain a collection of running examples (including source code, user-defined graph grammars, and configuration files) in a [separate repository](https://github.com/moves-rwth/attestor-examples). All of these examples can be directly executed using provided auxiliary scripts. Please confer the documentation in the examples repository for further details.
 
