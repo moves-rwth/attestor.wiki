@@ -1,4 +1,4 @@
-**This page contains brief and mostly informal descriptions of most definitions, concepts and terminology used within Attestor. Further details are found in the [[publications section|Home#publications]] of Attestor's documentation.**
+**This page contains brief and mostly informal descriptions of most definitions, concepts and terminology used within Attestor. Further details are found in the [publications section](https://github.com/moves-rwth/attestor) of Attestor's documentation.**
 
 ### Abstract Semantics
 
@@ -6,7 +6,7 @@ The abstract semantics determines how a program is executed on [[abstract heap c
 
 The abstract semantics used within Attestor is derived automatically from the [[concrete semantics|Glossary#concrete-semantics]] and provided [[graph grammars|Glossary#hyperedge-replacement-grammar]] that determine [[canonicalization|Glossary#canonicalization]] and [[materialization|Glossary#materialization]]. 
 
-Intuitively, the abstract semantics of executing a program `P` corresponds to first materializing `P` to ensure that the concrete semantics of `P` can be executed. 
+Intuitively, the abstract semantics of executing a program `P` on abstract state `S` corresponds to first materializing `S` to ensure that the concrete semantics of `P` can be executed. 
 Executing the concrete semantics of `P` is the next step.
 The result is then canonicalized into an abstract heap configuration again.
 
@@ -25,6 +25,11 @@ An abstract heap configuration is a [[heap configuration|Glossary#heap-configura
 
 An admissible heap configuration is a [[heap configuration|Glossary#heap-configuration]] that contains no [[violation points|Glossary#violation-point]].
 In other words, there exists no [[node|Glossary#node]] with an [[attached variable edge|Glossary#attached-variable]] and an [[attached|Glossary#attached-hyperedge]] [[nonterminal hyperedge|Glossary#nonterminal]] such that at least one [[tentacle|Glossary#tentacle]] connected to that node is _not_ a [[reduction tentacle|Glossary#reduction-tentacle]].
+
+### Annotation
+
+An annotation is an optional part of a [[selector label | glossary#selector ]] that is accessible by the grammar but not by the program.
+For example selector labels "left [0]" and "left [1]" would both correspond to the field `left` in the program, but would be distinguished when computing [[ embeddings | glossary#embedding ]].
 
 ### Atomic Proposition
 
@@ -83,7 +88,7 @@ Concretization in Attestor coincides with computing the [[heap language|Glossary
 ### Constant
 
 A literal, such as `null`, `true`, `false`, etc. 
-From a modeling perspective, constants are treated within Attestor like [[variables|Glossary#variable]].
+From a modeling perspective, constants are treated within Attestor like [[variables|Glossary#variable-edge]].
 However, they cannot be modified by the [[program semantics|Glossary#semantics]].
 
 Furthermore, certain optimizations treat constants different from variables. For example, by default, constants are ignored when checking whether an [[abstraction|Glossary#abstraction]] violates [[admissibility|Glossary#admissible-heap-configuration]].
@@ -130,7 +135,7 @@ For example, one can construct a refined grammar that stores for each nontermina
 A heap configuration is a [[hypergraph|Glossary#hypergraph]] equipped with additional restrictions to ensure that it models a realistic heap together with [[program variables|Glossary#variable-edge]] and [[constansts|Glossary#constant]]. These restrictions are as follows:
 
 - All [[hyperedges|Glossary#hyperedge]] are either labeled with a [[selector|Glossary#selector]], [[nonterminal|Glossary#nonterminal]], [[variable|Glossary#variable-edge]], [[constant|Glossary#constant]], or [[marking|Glossary#marking]].
-- For every node [[node|Glossary#node]] `n` and every selector `s` there is at most one edge with source `n`, i.e. `n` is the first [[attached node|Glossary#attached-node]] of that edge, that is labeled with `s`.
+- For every [[node|Glossary#node]] `n` and every selector `s` there is at most one edge with source `n`, i.e. `n` is the first [[attached node|Glossary#attached-node]] of that edge, that is labeled with `s`.
 - For every variable name there is at most one hyperedge that is labeled with this variable name.
 - There is a unique hyperedge labeled with `null` that is attached to a node which is _not_ the source of any edges labeled with selectors.
 
@@ -179,6 +184,11 @@ Furthermore, their [[heap configuration|Glossary#heap-configuration]] correspond
 
 There is not necessarily a unique input state as, for example, many initial states can be generated if [[Markings|Glossary#marking]] are used.
 
+### Intermediate Reference
+An internal reference for communication between methodExecution, such that this, return,
+param_n, etc.. From a modeling perspective they are treated within Attestor like variables. However, they cannot 
+be referenced in the original program and are always removed on first access.
+
 ### Isomorphism
 
 Two [[hypergraphs|Glossary#hypergraph]] are isomorphic if they are identical up to renaming of nodes and edges (but not their [[labels|Glossary#label]]). More formally, there must exist bijective functions between the nodes and edges of two hypergraphs that preserve the hypergraph's attachment functions,  labeling functions and sequences of external nodes, respectively.  
@@ -186,7 +196,7 @@ Two [[hypergraphs|Glossary#hypergraph]] are isomorphic if they are identical up 
 ### Label
 
 A label of a [[hyperedge|Glossary#nonterminal]] is a symbol with an assigned [[rank|Glossary#rank]].
-Within Attestor, a label is either a [[variable|Glossary#variable-edge]] name, a [[constant|Glossary#constant]] name, a [[marking|Glossary#marking]] (all of rank 1), a [[selector|Glossary#selector]] (of rank 2), or a [[nonterminal|#Glossary#nonterminal]] (of arbitrary rank).
+Within Attestor, a label is either a [[variable|Glossary#variable-edge]] name, a [[constant|Glossary#constant]] name, a [[marking|Glossary#marking]] (all of rank 1), a [[selector|Glossary#selector]] (of rank 2), or a [[nonterminal|Glossary#nonterminal]] (of arbitrary rank).
 
 ### Language Inclusion
 
@@ -199,7 +209,7 @@ Since language inclusion is undecidable in general, Attestor either requires add
 
 ### Linear Temporal Logic
 
-[Linear temporal logic](https://en.wikipedia.org/wiki/Linear_temporal_logic) (LTL) is a popular logic to write specifications that is supported by Attestor for a specialized set of [[atomic propositions|Glossary#atomic-propositions]].
+Linear temporal logic (LTL) is a popular logic to write specifications that is supported by Attestor for a specialized set of [[atomic propositions|Glossary#atomic-propositions]].
 
 There is a dedicated Wiki page on writing [[LTL specifications|LTL-Specifications]] for program analysis with Attestor.
 
@@ -242,6 +252,10 @@ Program states make up the nodes of a [[state space|Glossary#state-space]].
 
 Every [[label|Glossary#label]] is assigned a rank that determines the number [[nodes attached|Glossary#attached-node]] to a [[hyperedge|Glossary#hyperedge]] with that label.
 
+### Reduction Tentacle
+If a nonterminal edge cannot be concretised to outgoing edges at its i-th
+attached node, the i-th tentacle of this nonterminal  is called a reduction tentacle.
+
 ### Rule
 
 A rule of a [[graph grammar|Glossary#hyperedge-replacement-grammar]] is a mapping of a [[nonterminal|Glossary#nonterminal]] to a [[hypergraph|Glossary#hypergraph]] such that the [[rank|Glossary#rank]] of the nonterminal coincides with the number of [[external nodes|Glossary#external-node]] of the rule's right-hand side.
@@ -280,7 +294,7 @@ The labels of states are [[atomic propositions|Glossary#atomic-proposition]].
 State space generation refers the construction of a [[state space|Glossary#state-space]] for a given program, [[initial state|Glossary#initial-state]] and [[graph grammar|Glossary#hyperedge-replacement-grammar]].
 
 Initially, the state space consists only of all initial states.
-After that, the [[abstract program semantics|Glossary#abstract-semantics]] and adding the resulting states to the state space until a fixed point is reached.
+After that, the [[abstract program semantics|Glossary#abstract-semantics]] is computing and adding the resulting successor states to the state space until a fixed point is reached.
 
 ### Spurious Counterexample
 
