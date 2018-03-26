@@ -209,7 +209,7 @@ Since language inclusion is undecidable in general, Attestor either requires add
 
 ### Linear Temporal Logic
 
-Linear temporal logic (LTL) is a popular logic to write specifications that is supported by Attestor for a specialized set of [[atomic propositions|Glossary#atomic-propositions]].
+[Linear temporal logic](https://en.wikipedia.org/wiki/Linear_temporal_logic) (LTL) is a popular logic to write specifications that is supported by Attestor for a specialized set of [[atomic propositions|Glossary#atomic-propositions]].
 
 There is a dedicated Wiki page on writing [[LTL specifications|LTL-Specifications]] for program analysis with Attestor.
 
