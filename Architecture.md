@@ -1,4 +1,4 @@
-Attestor is organized in _phases_ which are executed sequentially; each phase taking as an input the output of previous phases.
+Attestor is organized in _phases_ which are executed sequentially, each phase taking as an input the output of previous phases.
 The following picture illustrates the main components of Attestor in which several phases are grouped into one.
 
 ![Overview of Attestor's architecture](https://raw.githubusercontent.com/moves-rwth/attestor/site/architecture.png)
