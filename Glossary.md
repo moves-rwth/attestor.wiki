@@ -77,14 +77,14 @@ A [[marking|Glossary#marking]] that is derived from another marking and placed, 
 ### Concrete Semantics
 
 The semantics for symbolically executing a program on [[heap configurations|Glossary#heap-configuration]].
-It is thus a partial transformer that, for any given program, takes a heap configuration and maps it to one or more heap configuratiosn that capture the effect of executing the program.
+It is thus a partial transformer that, for any given program, takes a heap configuration and maps it to one or more heap configurations that capture the effect of executing the program.
 The concrete semantics is in general not suitable to be executed on [[abstract heap configurations|Glossary#abstract-heap-configuration]] as it is agnostic of [[nonterminal hyperedges|Glossary#nonterminal]].
 
-### Concretization
+### Concretisation
 
-Concretization yields the set of fully concrete [[heap configurations|Glossary#heap-configuration]], i.e. heap configurations that do not contain any [[nonterminals|Glossary#nonterminal]], of a given [[abstract heap configuration|Glossary#abstract-heap-configuration]]. 
+Concretisation yields the set of fully concrete [[heap configurations|Glossary#heap-configuration]], i.e. heap configurations that do not contain any [[nonterminals|Glossary#nonterminal]], of a given [[abstract heap configuration|Glossary#abstract-heap-configuration]]. 
 
-Concretization in Attestor coincides with computing the [[heap language|Glossary#nonterminal]] of an abstract heap configuration.
+Concretisation in Attestor coincides with computing the [[heap language|Glossary#nonterminal]] of an abstract heap configuration.
 
 ### Constant
 
@@ -220,7 +220,7 @@ A marking is a special [[variable|Glossary#variable-edge]] that cannot be access
 
 ### Materialization
 
-Materialization refers to the process of partially [[concretizing|Glossary#concretization]] an [[abstract heap configuration|Glossary#abstract-heap-configuration]] such that one step of the [[concrete semantics|Glossary#concrete-semantics]] can be executed.
+Materialization refers to the process of partially [[concretizing|Glossary#concretisation]] an [[abstract heap configuration|Glossary#abstract-heap-configuration]] such that one step of the [[concrete semantics|Glossary#concrete-semantics]] can be executed.
 
 This usually corresponds to applying all possible [[derivations|Glossary#derivation]] that remove [[violation points|Glossary#violation-point]] preventing the concrete semantics from being executable on the given abstract heap configuration. 
 
