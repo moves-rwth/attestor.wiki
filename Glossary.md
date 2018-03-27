@@ -68,7 +68,7 @@ Note that due to heuristics and optimisations, not every form of canonicalisatio
 A canonical state is a [[program state|Glossary#program-state]] in a [[state space|Glossary#state-space]] with the special property that its [[heap language|Glossary#heap-language]] is disjoint from the heap languages of all other states in a state space.
 
 [[Canonicalisation|Glossary#canonicalisation]] in theory yields a canonical state. 
-In practice however, optimizations, e.g. omitting certain [[abstractions|Glossary#abstraction]], may yield states that are not canonical.
+In practice however, optimisations, e.g. omitting certain [[abstractions|Glossary#abstraction]], may yield states that are not canonical.
 
 ### Composed Marking
 
@@ -92,7 +92,7 @@ A literal, such as `null`, `true`, `false`, etc.
 From a modeling perspective, constants are treated within Attestor like [[variables|Glossary#variable-edge]].
 However, they cannot be modified by the [[program semantics|Glossary#semantics]].
 
-Furthermore, certain optimizations treat constants different from variables. For example, by default, constants are ignored when checking whether an [[abstraction|Glossary#abstraction]] violates [[admissibility|Glossary#admissible-heap-configuration]].
+Furthermore, certain optimisations treat constants different from variables. For example, by default, constants are ignored when checking whether an [[abstraction|Glossary#abstraction]] violates [[admissibility|Glossary#admissible-heap-configuration]].
 
 ### Contract
 
