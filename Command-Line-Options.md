@@ -7,7 +7,7 @@ This is a collection of all command line options within Attestor sorted by categ
 Optionally provides a brief textual description of the specified analysis.  
 
 ### `--load`, `-l` _SETTINGS_FILE_
-Additionally loads all command line options that are contained in the supplied settings file.
+Additionally loads all command line options that are contained in the supplied [[settings file|Settings-file]].
 A settings file may contain all command line options presented on this page except for `--load`.
 In case of conflicting options, explicitly provided command line options have precedence over options in the settings file.
 
