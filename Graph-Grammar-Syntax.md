@@ -22,4 +22,4 @@ having the following form:
  * [Here](https://github.com/moves-rwth/attestor-examples/blob/master/SLList/configuration/grammar/SLList.json) you can see
 an example of a grammar without indices modelling singly linked lists.
  * [Here](https://github.com/moves-rwth/attestor-examples/blob/master/AVLTree/configuration/grammar/avltree.json) you can
-see an example of an indexed grammar modelling avl-trees.
+see an example of an indexed grammar modelling AVL trees.
