@@ -30,7 +30,7 @@ More precisely, affected options whose arguments are concatenated with prefix _P
 - `--export-contracts` ([[link|Command-Line-Options#--export-contracts-path]])
 - `--save-contracts` ([[link|Command-Line-Options#--save-contracts-path]])
 
-If option `--root-path` is not explicitly, the root path is set to the empty string.
+If option `--root-path` is not given, the root path is set to the empty string.
 
 ## Input Options
 
