@@ -72,7 +72,7 @@ In practice however, optimizations, e.g. omitting certain [[abstractions|Glossar
 
 ### Composed Marking
 
-A [[marking|Glossary#marking]] that is derived from another marking and placed, for example, on one of its direct successors.
+A [[marking|Glossary#marking]] that is derived from another marking and placed, for example, on one of the direct successors of the respective node.
 
 ### Concrete Semantics
 
@@ -135,12 +135,12 @@ For example, one can construct a refined grammar that stores for each nontermina
 
 A heap configuration is a [[hypergraph|Glossary#hypergraph]] equipped with additional restrictions to ensure that it models a realistic heap together with [[program variables|Glossary#variable-edge]] and [[constansts|Glossary#constant]]. These restrictions are as follows:
 
-- All [[hyperedges|Glossary#hyperedge]] are either labeled with a [[selector|Glossary#selector]], [[nonterminal|Glossary#nonterminal]], [[variable|Glossary#variable-edge]], [[constant|Glossary#constant]], or [[marking|Glossary#marking]].
-- For every [[node|Glossary#node]] `n` and every selector `s` there is at most one edge with source `n`, i.e. `n` is the first [[attached node|Glossary#attached-node]] of that edge, that is labeled with `s`.
-- For every variable name there is at most one hyperedge that is labeled with this variable name.
-- There is a unique hyperedge labeled with `null` that is attached to a node which is _not_ the source of any edges labeled with selectors.
+- All [[hyperedges|Glossary#hyperedge]] are either labelled with a [[selector|Glossary#selector]], [[nonterminal|Glossary#nonterminal]], [[variable|Glossary#variable-edge]], [[constant|Glossary#constant]], or [[marking|Glossary#marking]].
+- For every [[node|Glossary#node]] `n` and every selector `s` there is at most one edge with source `n`, i.e. `n` is the first [[attached node|Glossary#attached-node]] of that edge, that is labelled with `s`.
+- For every variable name there is at most one hyperedge that is labelled with this variable name.
+- There is a unique hyperedge labelled with `null` that is attached to a node which is _not_ the source of any edges labelled with selectors.
 
-Furthermore, we refer to a heap configuration that contains at least one hyperedge labeled with a nonterminal as an [[abstract heap configuration|Glossary#abstract-heap-configuration]].
+Furthermore, we refer to a heap configuration that contains at least one hyperedge labelled with a nonterminal as an [[abstract heap configuration|Glossary#abstract-heap-configuration]].
 Otherwise, a heap configuration is called _concrete_.
 
 ### Heap Language
@@ -169,12 +169,12 @@ For every hypergraph, a hyperedge replacement grammar specifies its [[language|G
 
 ### Hypergraph
 
-A hypergraph is an extension of a an ordinary undirected, edge-labeled graph in which [[edges|Glossary#hyperedge]] may be attached to an arbitrary ordered sequence of nodes instead of just two nodes.
+A hypergraph is an extension of an ordinary undirected, edge-labelled graph in which [[edges|Glossary#hyperedge]] may be attached to an arbitrary ordered sequence of nodes instead of just two nodes.
 More formally, a hypergraph consists of a finite set of [[nodes|Glossary#node]], a finite set of [[hyperedges|Glossary#hyperedge]], a function mapping each hyperedge to its sequence of [[attached nodes|Glossary#attached-nodes]], a function mapping each hyperedge to its [[label|Glossary#label]], and a sequence of [[external nodes|Glossary#external node]]. 
 
 ### Index
 
-[[Hyperedges|Glossary#hyperedges]] may be additionally labeled with a finite sequence of symbols, called indices, that can be accessed by an extension of standard [[hyperedge replacement grammars|Glossary#hyperedge-replacement-grammar]] that are called _indexed graph grammars_. 
+[[Hyperedges|Glossary#hyperedges]] may be additionally labelled with a finite sequence of symbols, called indices, that can be accessed by an extension of standard [[hyperedge replacement grammars|Glossary#hyperedge-replacement-grammar]] that are called _indexed graph grammars_. 
 
 These grammars are more expressive than standard context-free graph grammars while preserving most of their desriable properties. 
 
@@ -270,7 +270,7 @@ A selector is a [[label|Glossary#label]] of rank two that represents a pointer v
           private C y;
      }
 
-leads to two selectors: `x` and `y`. A [[hyperedge|Glossary#hyperedge]] labeled with a selector corresponds to a pointer from the edge's source [[node|Glossary#node]], i.e. its first [[attached node|Glossary#attached-node]], to the edge's target node, i.e. its second attached node.
+leads to two selectors: `x` and `y`. A [[hyperedge|Glossary#hyperedge]] labelled with a selector corresponds to a pointer from the edge's source [[node|Glossary#node]], i.e. its first [[attached node|Glossary#attached-node]], to the edge's target node, i.e. its second attached node.
 
 ### Semantics
 
@@ -287,7 +287,7 @@ See [[Program State|Glossary#program-state]].
 
 ### State Space
 
-A state space is a [labeled transition system](https://en.wikipedia.org/wiki/Transition_system), where each state (node of the underlying directed graph) is a [[program state|Glossary#program-state]].
+A state space is a [labelled transition system](https://en.wikipedia.org/wiki/Transition_system), where each state (node of the underlying directed graph) is a [[program state|Glossary#program-state]].
 The labels of states are [[atomic propositions|Glossary#atomic-proposition]].
 
 ### State Space Generation
@@ -312,8 +312,8 @@ Every [[node|Glossary#node]] is assigned a type which intuitively corresponds ei
 
 ### Variable Edge
 
-A variable edge is a [[hyperedge|Glossary#hyperedge]] of rank 1 that is [[labeled|Glossary#label]] with a variable name.
+A variable edge is a [[hyperedge|Glossary#hyperedge]] of rank 1 that is [[labelled|Glossary#label]] with a variable name.
 
 ### Violation Point
 
-A pair consisting of a [[variable|Glossary#variable]] and a [[selector|Glossary#selector]] is called a violation point if the unique [[attached node|Glossary#attached-node]] of the variable is not the source of an edge labeled with the selector, but it is attached to a [[nonterminal hyperedge|Glossary#nonterminal]] such that there exists some [[derivation|Glossary#derivation]] which adds such an edge labeled with the selector to the node.
+A pair consisting of a [[variable|Glossary#variable]] and a [[selector|Glossary#selector]] is called a violation point if the unique [[attached node|Glossary#attached-node]] of the variable is not the source of an edge labelled with the selector, but it is attached to a [[nonterminal hyperedge|Glossary#nonterminal]] such that there exists some [[derivation|Glossary#derivation]] which adds such an edge labelled with the selector to the node.
