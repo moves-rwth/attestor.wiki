@@ -14,12 +14,12 @@ The result is then canonicalized into an abstract heap configuration again.
 
 Abstraction refers to the process of computing an [[abstract heap configuration|Glossary#abstract-heap-configuration]], say `K`, from a given (abstract) heap configuration, say `H`, such that the [[heap language|Glossary#heap-language]] of `K` subsumes the heap language of `H`.
 
-Abstraction within Attestor is performed by applying [[graph grammar|Glossary#hyperedge-replacement-grammar]] derivations _backwards_. In each derivation step, an [[embedding|Glossary#embedding]] of a [[rule's|Glossary#rule]] right-hand side is replaced by a [[hyperedge|Glossary#hyperedge]] that is labelled by the left-hand side [[nonterminal|Glossary#nonterminal]] .
+Abstraction within Attestor is performed by applying [[graph grammar|Glossary#hyperedge-replacement-grammar]] derivations _backwards_. In each derivation step, an [[embedding|Glossary#embedding]] of a [[rule's|Glossary#rule]] right-hand side is replaced by a [[hyperedge|Glossary#hyperedge]] that is labelled by the left-hand side [[nonterminal|Glossary#nonterminal]].
 
 
 ### Abstract Heap Configuration
 
-An abstract heap configuration is a [[heap configuration|Glossary#heap-configuration]] that contains at least one [[hyperedge|Glossary#hyperedge]] which is labeled with a [[nonterminal|Glossary#nonterminal]].
+An abstract heap configuration is a [[heap configuration|Glossary#heap-configuration]] that contains at least one [[hyperedge|Glossary#hyperedge]] which is labelled with a [[nonterminal|Glossary#nonterminal]].
 
 ### Admissible Heap Configuration
 
