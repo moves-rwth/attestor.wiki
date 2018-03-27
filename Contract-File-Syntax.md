@@ -21,12 +21,12 @@ Contracts are specified as JSON-objects of the form
 ```json
 {
   "precondition": HeapConfigurationObject,
-  "postconditions":[ HeapConfigurationObect ]
+  "postconditions":[ HeapConfigurationObject ]
 }
 ```
   * `precondition` is the heap configuration which serves as input to the method analysis. 
-That is, it is only the reachable fragment of the heap where the method is invoked.
+That is, it corresponds to the fragment of the heap that is reachable from the method's input parameters.
   * `postconditions` are all final states in the analysis of the method given the precondition,
 i.e. the effect of the method on the reachable fragment.
 
-The syntax of `HeapConfigurationObjects` is  explained [[ here | heap-configuration-syntax ]]
+The syntax of `HeapConfigurationObjects` is explained [[ here | heap-configuration-syntax ]]
