@@ -1,4 +1,4 @@
-Attestor allows to manually specify [[contracts | Glossary#contract]] for methods that should not be analyzed automatically (for example library functions).
+Attestor allows to manually specify [[contracts | Glossary#contract]] for methods that should not be analysed automatically (for example library functions).
 The contracts for one method have to be in the same file.
 Contracts are specified as JSON-objects of the form
 ```json
