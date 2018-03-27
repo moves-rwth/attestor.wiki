@@ -36,14 +36,14 @@ If option `--root-path` is not given, the root path is set to the empty string.
 
 ### `--class`, `-c` _CLASSNAME_
 
-Determines the class containing the top-level method should be analyzed. 
-The actually analyzed method is set via `--method` ([[link|Command-Line-Options#--method--m]]) 
+Determines the class containing the top-level method to be analysed. 
+This method is set via `--method` ([[link|Command-Line-Options#--method--m]]) 
 
 ### `--classpath`, `-cp` _PATH_TO_CLASS_FILES_
 
 Determines the path to the classes that should be analyzed. 
  
-If `--root-path` ([[link|Command-Line-Options#--root-path--rp-path]]) is set then the common root path is added as a prefix to the classpath.
+If `--root-path` ([[link|Command-Line-Options#--root-path--rp-path]]) is set then the common root path is added as a prefix to the class path.
 
 ### `--contract` _CONTRACT_FILE_
 
@@ -73,7 +73,7 @@ If `--root-path` ([[link|Command-Line-Options#--root-path--rp-path]]) is set the
 
 Sets the name of the top-level method in the class determined by `--class` ([[link|Command-Line-Options#--class--c-classname]]) that should be analyzed.
 
-Notice that the method must be uniquely identifiable by its name without parameters into account. 
+Notice that the method must be uniquely identifiable by its name without taking parameters into account. 
 
 If the supplied method has parameters, it is recommended to also supply a suitable [[initial state|Glossary#initial-state]] via `--initial` ([[link|Command-Line-Options#--initial--i-initial_heap_file]]).
 
