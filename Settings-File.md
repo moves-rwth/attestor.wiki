@@ -1,6 +1,6 @@
 A settings file, commonly ending with the suffix `.attestor`, is a collection of [[command line options|Command-Line-Options]] that can be imported using the `--load` option ([[link|Command-Line-Options#--load--l-settings_file]]). All additionally provided [[command line options|Command-Line-Options]] are interpreted _after_ loading a settings file and thus overwrite its options.
 
-Settings files may contain all [[command line options|Command-Line-Options]] except for `--load`, where each line of the settings file must contain at most one options, i.e. empty lines are permitted.
+Settings files may contain all [[command line options|Command-Line-Options]] except for `--load`, where each line of the settings file must contain at most one option, i.e. empty lines are permitted.
 Furthermore, lines starting with '#' are comments and thus ignored.
 
 A collection of settings files is found in the [examples repository](https://github.com/moves-rwth/attestor-examples).
