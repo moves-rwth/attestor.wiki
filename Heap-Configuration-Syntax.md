@@ -1,5 +1,5 @@
 Initial [[heap configurations|Glossary#heap-configuration]] can be manually specified as an input for Attestor.
-They have to be specified in JSON format as further specified below.
+They have to be given in JSON format as further specified below.
 
 ## Hypergraph Object
 Heap configurations are JSON-Objects with the attributes
