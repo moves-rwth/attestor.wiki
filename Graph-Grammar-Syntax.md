@@ -12,9 +12,9 @@ Graph grammars are specified as a JSON-array of rules having the following form:
  * `nonterminal`: the [[ nonterminal | glossary#nonterminal ]] on the left hand side of this rule
  * `rank` see [[ rank | glossary#rank ]]
  * `reductionTentacles` is `true` at position i if the i'th tentacle is a [[reduction tentacle | glossary#reduction-tentacle ]]
- * `index` is an optional attribute for indexed grammars. (For its syntax see [[here|index-syntax]])
- * `rules` is an array of heap-configurations which form the right hand sides of this rule. 
-(For their syntax see [[here | heap-configuration-syntax ]])
+ * `index` is an optional attribute for indexed grammars. (For its syntax see [[here|index-syntax]].)
+ * `rules` is an array of heap configurations which form the right hand sides of this rule. 
+(For their syntax see [[here | heap-configuration-syntax ]].)
 
 ***
 
