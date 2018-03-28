@@ -228,7 +228,7 @@ The [[tentacles | glossary#tentacle ]] of the hyperedge are specified as an arra
 ]
 ```
 Above you see an example of an indexed nonterminal edge `AVLTree [s,()]` with adjacent nodes `0`,`1`,`2`,`3` and `8`,
-thereas the example below shows a nonterminal edge `List` without index and adjacent nodes `3` and `1`:
+whereas the example below shows a nonterminal edge `List` without index and adjacent nodes `3` and `1`:
 ```json
 "hyperedges":[{
   "label":"List",
