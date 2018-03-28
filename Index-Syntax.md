@@ -72,7 +72,7 @@ see [[ CONCRETE | index-syntax#concrete-symbol ]] and [[ VARIABLE | index-syntax
 Let `s` be a concrete index symbol, `X` an abstract one and `()` an index variable.
 The left hand side `Tree[ss()]` then matches for example `Tree[ssZ]`, `Tree[ssssssZ]` or `Tree[ssX]`.
 However, it does not matches neither `Tree[sZ]` nor `Tree[aaZ]` nor `List[ssZ]`.
-It can also match `Tree[X]` if there is a suitable materialization for `X`.
+It can also match `Tree[X]` if there is a suitable materialisation for `X`.
 
 Here is how you would specify this index in the input format:
 ```json
@@ -84,15 +84,15 @@ Here is how you would specify this index in the input format:
 ## Concrete Symbol
 
 To tell ATTESTOR that a certain symbol in your input is meant to be a concrete (non-bottom) symbol, it has to
-start with a **lower case**.
+start with a **lower case** character.
 
 ### Examples
-The following are recognized as concrete symbols:
+The following are recognised as concrete symbols:
  * `s` 
  * `succ`
  * `concreteSymbol`
 
-However, the next examples are *not* recognized as concrete symbols (in brackets what they would be taken for):
+However, the next examples are *not* recognised as concrete symbols (in brackets what they would be taken for):
  * `S` (bottom symbol)
  * `Succ` (bottom symbol)
  * `_succ` (abstract symbol)
@@ -102,12 +102,12 @@ However, the next examples are *not* recognized as concrete symbols (in brackets
 Bottom symbols are indicated by starting with an **upper case** letter.
 
 ### Examples
-The following are recognized as bottom symbols:
+The following are recognised as bottom symbols:
  * `Z` 
  * `C`
  * `Bottom`
 
-However, the next examples are *not* recognized as bottom symbols (in brackets what they would be taken for):
+However, the next examples are *not* recognised as bottom symbols (in brackets what they would be taken for):
  * `z` (concrete symbol)
  * `boTTom` (concrete symbol)
  * `_Z` (abstract symbol)
@@ -118,12 +118,12 @@ Abstract symbols are indicated by starting with an **underscore**.
 Note, that this underscore is omitted in output for readability.
 
 ### Examples
-The following are recognized as abstract symbols:
+The following are recognised as abstract symbols:
  * `_X` 
  * `_A`
  * `_Abstract`
 
-However, the next examples are *not* recognized as bottom symbols (in brackets what they would be taken for):
+However, the next examples are *not* recognised as bottom symbols (in brackets what they would be taken for):
  * `a` (concrete symbol)
  * `Abstract` (bottom symbol)
  * `X` (bottom symbol)
