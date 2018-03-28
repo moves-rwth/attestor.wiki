@@ -33,13 +33,13 @@ Actual markings are determined by the atomic propositions occurring in supplied 
 #### Grammar & Abstraction Preprocessing
 
 Depending on the [[atomic propositions|Glossary#atomic-proposition]] which occur in supplied [[LTL specifications|Glossary#linear-temporal-logic]], we first perform [[grammar refinement|Glossary#grammar-refinement]].
-After that, the abstraction preprocessing phase computes the actual transformers used in the [[state space generation algorithm|Glossary#state-space-generation]], i.e. [[canonicalization|Glossary#canonicalization]],
- [[materialization|Glossary#materialization]], garbage collection, assignment of atomic propositions, etc.
+After that, the abstraction preprocessing phase computes the actual transformers used in the [[state space generation algorithm|Glossary#state-space-generation]], i.e. [[canonicalisation|Glossary#canonicalisation]],
+ [[materialisation|Glossary#materialisation]], garbage collection, assignment of atomic propositions, etc.
 
 #### State Space Generation
 
 The figure below illustrates a high-level perspective of the [[state space generation|Glossary#state-space-generation]] loop (without procedure calls). 
-The state space generation loop attempts to discover new [[program states|Glossary#program-state]] until a fixed point is reached. To this end, the [[abstract program semantics|Glossary#abstract-semantics]] is applied, i.e. states are [[concretized|Glossary#materialization]] such that the [[concrete semantics|Glossary#concrete-semantics]] can be executed. After that, during rectification, program states are cleaned up. For example, the garbage collector is executed. The resulting states are then [[abstracted|Glossary#canonicalization]], labeled with [[atomic propositions|Glossary#atomic-proposition]], and inserted into the state space if they are not [[subsumed|Glossary#Glossary#language-inclusion]] by already existing states. 
+The state space generation loop attempts to discover new [[program states|Glossary#program-state]] until a fixed point is reached. To this end, the [[abstract program semantics|Glossary#abstract-semantics]] is applied, i.e. states are [[concretised|Glossary#materialisation]] such that the [[concrete semantics|Glossary#concrete-semantics]] can be executed. After that, during rectification, program states are cleaned up. For example, the garbage collector is executed. The resulting states are then [[abstracted|Glossary#canonicalisation]], labeled with [[atomic propositions|Glossary#atomic-proposition]], and inserted into the state space if they are not [[subsumed|Glossary#language-inclusion]] by already existing states. 
 
 ![State space generation loop](https://raw.githubusercontent.com/moves-rwth/attestor/site/states-space-generation.png)
 
