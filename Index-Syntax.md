@@ -1,9 +1,9 @@
 In indexed mode, nonterminal edges can additionally be labelled with an [[ index | glossary#index ]],
 which is composed of _index symbols_. 
 Edges of [[ heap configurations | glossary#heap-configuration ]] can either be labelled with a
-[[ concrete | index-syntax#concrete-index ]] or [[ abstract | index-syntax#abstract-index ]] index,
+[[ concrete | index-syntax#concrete-indices ]] or [[ abstract | index-syntax#abstract-indices ]] index,
 while nonterminals on the left-hand side and nonterminal edges on the right-hand side of grammar rules can be labelled
-either with a [[ concrete | index-syntax#concrete-index ]] or [[ instantiable | index-syntax#instantiable-index ]]  index.
+either with a [[ concrete | index-syntax#concrete-indices ]] or [[ instantiable | index-syntax#instantiable-indices ]]  index.
 
 Indices are specified as a JSON-Array of Strings representing individual [[index symbols | index-syntax#index-symbols]].
 
@@ -12,7 +12,7 @@ Indices are specified as a JSON-Array of Strings representing individual [[index
 The _meaning_ of the index symbols depends entirely on the grammar manipulating them.
 In the examples of this section we are merely suggesting possible uses of indices.
 
-## Concrete Index
+## Concrete Indices
 A concrete index models a specific information for the nonterminal.
 It has the form 
 ```regex
@@ -35,8 +35,8 @@ and
 "index":["Z"]
 ```
 
-## Abstract Index
-Abstract Indices model relative information on the nonterminals.
+## Abstract Indices
+An abstract index models relative information on the nonterminals.
 They have the form
 ```Regex
 CONCRETE* ABSTRACT
@@ -61,7 +61,7 @@ and
 "index":["_X"]
 ```
 
-## Instantiable Index
+## Instantiable Indices
 An instantiable index can match several concrete or abstract indices with the same prefix. It has the form
 ```regex
 CONCRETE* VARIABLE
