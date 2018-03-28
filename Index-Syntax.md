@@ -84,7 +84,7 @@ Here is how you would specify this index in the input format:
 ## Concrete Symbol
 
 To tell ATTESTOR that a certain symbol in your input is meant to be a concrete (non-bottom) symbol, it has to
-start with a **lower case** character.
+start with a **lower case** letter.
 
 ### Examples
 The following are recognised as concrete symbols:
