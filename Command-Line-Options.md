@@ -87,7 +87,7 @@ Please confer the list of [[predefined data structures|Predefined-Data-Structure
 
 Renames the provided class, i.e. [[node type|Glossary#type]], together with the [[selectors|Glossary#selector]] of the specified class.
 
-## Options Guiding Abstraction and Concretization
+## Options Guiding Abstraction and Concretisation
 
 ### `--admissible-abstraction`, `-a`
 Discards certain [[abstractions|Glossary#abstraction]] to establish a weak version of [[admissibility|Glossary#admissible-heap-configuration]]: If a [[node|Glossary#node]], say _u_, has an [[attached variable|Glossary#attached-variable]] then _u_ may not belong to the nodes of an [[embedding|Glossary#embedding]] used for abstraction. The same holds for [[base markings|Glossary#base-marking]], which are treated like [[variables|Glossary#variable-edge]]. [[Constants|Glossary#constant]] and [[composed markings|Glossary#composed-marking]] are not considered unless the options `--admissible-constants` ([[link|Command-Line-Options#--admissible-constants--ac]]) and `--admissible-markings` ([[link|Command-Line-Options#--admissible-markings--am]]) are set, respectively.
@@ -104,7 +104,7 @@ If `--admissible-abstraction` ([[link|Command-Line-Options#--admissible-abstract
 Otherwise, this option has no effect.
 
 ### `--admissible-full`
-Enforces that all [[program states|Glossary#program-state]] are [[admissible|Glossary#admissible-heap-configuration]] before they are added to the [[state space|Glossary#state-space]]. This is achieved by performing additional [[materialization|Glossary#materialization]] steps.
+Enforces that all [[program states|Glossary#program-state]] are [[admissible|Glossary#admissible-heap-configuration]] before they are added to the [[state space|Glossary#state-space]]. This is achieved by performing additional [[materialisation|Glossary#materialisation]] steps.
  
 Notice that this option does _not_ influence how [[abstraction|Glossary#abstraction]] is performed.
 
@@ -122,7 +122,7 @@ This option enforces that external nodes always refer to different nodes.
 
 ### `--indexed`
 
-If one or more of the supplied [[graph grammars|Glossary#hyperedge-replacement-grammar]] is [[indexed|Glossary#index]] then this option enables the use of this index for [[abstraction|Glossary#abstraction]] and [[materialization|Glossary#materialization]].
+If one or more of the supplied [[graph grammars|Glossary#hyperedge-replacement-grammar]] is [[indexed|Glossary#index]] then this option enables the use of this index for [[abstraction|Glossary#abstraction]] and [[materialisation|Glossary#materialisation]].
 
 ### `--post-processing`
 
