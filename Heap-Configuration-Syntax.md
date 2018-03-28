@@ -94,7 +94,7 @@ as the second external node.
 The name is either a [[ constant | Glossary#constant ]] (`null`, `true`, `false`, `-1`, `0`, or `1`) 
 or a [[parameter reference | Glossary#intermediate-reference ]] (`"@parameterX:"` with X being the index in the parameter list of the top-level method or `"@this"`).
 
-The target is the [[ identifier | heap-configuration-syntax#node-reference ]] of the node representing
+The target is the [[ identifier | heap-configuration-syntax#node-references ]] of the node representing
 the object or constant this variable should point to.
 
 **Note**: Any constants you do not specify manually will be inserted automatically by Attestor 
