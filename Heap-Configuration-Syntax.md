@@ -126,7 +126,7 @@ unexpected behaviour:
 "variables":[]
 ...
 ``` 
-instead you have to specify
+Instead you have to specify
 ```json
 "nodes":[{
   "type":"NULL",
