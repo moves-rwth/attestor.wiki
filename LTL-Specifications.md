@@ -30,8 +30,8 @@ Furthermore, supported atomic propositions `<atomicprop>` are given by the follo
 	    | "{" "identicNeighbours" "}"
 	    | "{" "isReachable(" <variable> "," <variable> ")" "}"
 	    | "{" "terminated" "}"
-	    | "{" <var> " == " <var> "}"
-	    | "{" <var> " != " <var> "}"
+	    | "{" <variable> " == " <variable> "}"
+	    | "{" <variable> " != " <variable> "}"
 ```
 
 where `<variable>` is a Java program variable, i.e. built from lower- and upper-case letters, numbers, "_" and "$", `<selectorList>` is a []-enclosed comma-separated list of fields and `<var>` is a variable, possibly followed a sequence of fields and `<NT>` is the identifier of a nonterminal defined in the input graph grammar.
