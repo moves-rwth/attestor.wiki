@@ -5,7 +5,7 @@ They have to be given in JSON format as further specified below.
 Heap configurations are JSON-Objects with the attributes
 ```json
 {
-  "nodes":[ NodeObect ],
+  "nodes":[ NodeObject ],
   "external":[ Number ] ,
   "variables":[ VariableObject ],
   "selectors":[ SelectorObject ],
