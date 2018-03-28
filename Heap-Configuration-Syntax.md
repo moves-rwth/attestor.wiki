@@ -73,7 +73,7 @@ The next example shows how different node types can be combined:
 creates one node representing the constant `0` one representing `null` and two nodes representing `List`-objects.
 
 ## Externals
-[[External nodes | Glossary#external-nodes ]] are specified by an array of [[ node identifiers | heap-configuration-syntax#node-references ]].
+[[External nodes | Glossary#external-node ]] are specified by an array of [[ node identifiers | heap-configuration-syntax#node-references ]].
 
 [[ Skip example | heap-configuration-syntax#variables ]]
 ### Example
