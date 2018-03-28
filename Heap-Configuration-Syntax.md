@@ -173,7 +173,7 @@ it points to the same node as `false`.
 ```
 The `label` specifies the field modeled by this selector edge.
 The field `annotation` to specify an [[ annotation | glossary#annotation ]] is **optional**.
-The `origin` should be set to the [[ node | heap-configuration-syntax#node-reference ]] representing the object this
+The `origin` should be set to the [[ node | heap-configuration-syntax#nodes ]] representing the object this
 field belongs to and 
 `target` to the node representing the object or constant this field points to.
 
