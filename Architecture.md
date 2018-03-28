@@ -71,4 +71,4 @@ The output of Attestor consists of
 
 The Attestor API gives access to the [[state space|Glossary#state-space]], generated [[contracts|Glossary#contract], [[model checking|Glossary#model-checking]] results, [[counterexamples|Glossary#counterexample]], execution times for all phases, and the sizes of generated state spaces.
 
-The Attestor frontend allows graphical exploration of state spaces, counterexamples, contracts, and supplied [[grammars|Glossary#hyperedge-replacement-grammars]].
+The Attestor frontend allows graphical exploration of state spaces, counterexamples, contracts, and supplied [[grammars|Glossary#hyperedge-replacement-grammar]].
