@@ -21,3 +21,4 @@ Pointers (references) between objects are drawn as directed blue edges that are 
 ###### Hyperedges
 [[Hyperedges|Glossary#hyperedge]] representing abstract heap shapes instead of pointers or variables are drawn as yellow boxes that are labeled with a [[nonterminal|Glossary#nonterminal]].
 Their sequence of [[attached nodes|Glossary#attached-node]] is depicted by numbered connections (corresponding to the order of the sequence) between the hyperedge and the attached nodes.
+In our example from above, there is a single nonterminal hyperedge labeled with `DLL` whose sequence of attached nodes is `[5,4,1,0]`.
