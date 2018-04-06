@@ -9,10 +9,10 @@ Attestor is a graph-based tool for analysing Java programs operating on dynamic 
 * [Reproducing Benchmarks](#reproducing-benchmarks) (without installation)
 * [Installation](#installation)
 * [Getting Started](#getting-started)
+* [A Guided Tour](#a-guided-tour)
 
 ### Documentation
 
-* [Detailed Example Analysis](#detailed-example-analysis)
 * [Options & Settings](#options--settings)
 * [Graphical User Interface](#graphical-user-interface)
 * [Architecture](#architecture)
@@ -61,7 +61,7 @@ The following software has to be installed prior to the installation of Attestor
 
 - [Java JDK 1.8][3]
 - [Apache Maven][4]
-- (Windows) Since Attestor uses [soot][13], please make sure that rt.jar is in your CLASSPATH.
+- Since Attestor uses [soot][13], please make sure that rt.jar is in your `CLASSPATH` and that `JAVA_HOME` is set correctly.
 
 ## Reproducing Benchmarks
 
@@ -106,15 +106,13 @@ from within the `target` directory.
 This should display a help page explaining all available [command line options](https://github.com/moves-rwth/attestor/wiki/Command-Line-Options).
 Since the above jar file contains all dependencies, it is safe to rename it and move the file to a more convenient directory.
 
-Detailed step-by-step instructions on using Attestor to analyze Java programs are found on the [detailed walkthrough page](https://github.com/moves-rwth/attestor/wiki/Walkthrough).
+## A Guided Tour
+
+An instructive example with step-by-step instructions on using Attestor to analyze Java programs is found in our [Wiki](https://github.com/moves-rwth/attestor/wiki/Tour).
 
 Furthermore, we maintain a collection of running examples (including source code, user-defined graph grammars, and configuration files) in a [separate repository](https://github.com/moves-rwth/attestor-examples). All of these examples can be directly executed using provided auxiliary scripts. Please confer the documentation in the examples repository for further details.
 
 # Documentation
-
-## Detailed Example Analysis
-
-An instructive example on using Attestor for program analyisis is found in our  [Wiki](https://github.com/moves-rwth/attestor/wiki/Walkthrough).
 
 ## Options & Settings
 
@@ -123,14 +121,19 @@ In particular, the options allow to pass [linear temporal logic specifications](
 
 It is possible to manually supply [graph grammars](https://github.com/moves-rwth/attestor/wiki/Graph-Grammar-Syntax), [initial heaps](https://github.com/moves-rwth/attestor/wiki/Heap-Configuration-Syntax), and [contracts](https://github.com/moves-rwth/attestor/wiki/Contract-File-Syntax) to Attestor.
 
-Please confer the respective pages for further details.
+Please confer the [respective page](https://github.com/moves-rwth/attestor/wiki/Command-Line-Options) for further details.
 
 ## Graphical User Interface
 
 [State spaces](https://github.com/moves-rwth/attestor/wiki/Glossary#state-space), [counterexamples](https://github.com/moves-rwth/attestor/wiki/Glossary#counterexample), [contracts](https://github.com/moves-rwth/attestor/wiki/Glossary#contract), and [graph grammars](https://github.com/moves-rwth/attestor/wiki/Glossary#hyperedge-replacement-grammar) can be exported by Attestor to a webpage for graphical exploration.
 The corresponding export options are found [here](https://github.com/moves-rwth/attestor/wiki/Command-Line-Options#export-options).
 
-Moreover, a brief explanation of our graphical notation for [heap configurations](https://github.com/moves-rwth/attestor/wiki/Glossary#heap-configuration) is found [here](https://github.com/moves-rwth/attestor/wiki/Graphical-Notation).
+A brief explanation of our graphical notation for [heap configurations](https://github.com/moves-rwth/attestor/wiki/Glossary#heap-configuration) is found [here](https://github.com/moves-rwth/attestor/wiki/Graphical-Notation).
+Please confer the [manual](https://github.com/moves-rwth/attestor/wiki/Graphical-User-Interface) for further information on the features of the graphical user interface.
+
+We provide a small online demo of the graphical user interface for state space exploration.
+Details about the underlying case study are found in the [guided tour](https://github.com/moves-rwth/attestor/wiki/Tour). The demo state space is found [here](http://www-i2.informatik.rwth-aachen.de/~matheja/exampleStateSpace/statespace.html).  
+
 
 ## Architecture
 
@@ -153,7 +156,7 @@ Attestor is developed by the [Chair for Software Modeling and Verification](http
 
 ## Publications 
 
-- Hannah Arndt, Christina Jansen, Joost-Pieter Katoen, Christoph Matheja, Thomas Noll: Let this Graph be your Witness! An Attestor for Verifying Java Pointer Programs. CAV 2018, to appear.
+- Hannah Arndt, Christina Jansen, Joost-Pieter Katoen, Christoph Matheja, Thomas Noll: Let this Graph be your Witness! An Attestor for Verifying Java Pointer Programs. CAV, to appear.
 - Christina Jansen: [Static Analysis of Pointer Programs - Linking Graph Grammars
 and Separation Logic][17]. PhD Thesis. RWTH Aachen University, 2017. 
 - Christina Jansen, Jens Katelaan, Christoph Matheja, Thomas Noll, Florian Zuleger: [Unified Reasoning About Robustness Properties of Symbolic-Heap Separation Logic][6]. ESOP: 611-638 (2017)
