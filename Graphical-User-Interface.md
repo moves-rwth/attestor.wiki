@@ -4,13 +4,14 @@ The main purpose is to enable a convenient way to explore generated [[state spac
 # Contents
 
 - [[Getting started|Graphical-User-Interface#getting-started]]
-- [[Analysis dashboard|Graphical-User-Interface#analysis-dashboard]]
 - [[Navigating through state spaces|Graphical-User-Interface#navigating-through-state-spaces]]
 - [[Selected states|Graphical-User-Interface#selected-states]]
 
 # Getting started
 
-# Analysis dashboard
+Attestor can generate web applications to graphically explore [[state spaces and counterexamples|Glossary#state-space]], [[grammars|Glossary#hyperedge-replacement-grammar]], [[contracts|Glossary#contract]], and particularly [[large states|Glossary#program-state]] that may not have been [[abstracted|Glossary#abstraction]] properly.
+
+To obtain the web application of interest, it is necessary to activiate the respective [[command-line options|Command-Line-Options#export-options]]. On this page, we concentrate on graphical exploration of state spaces and counterexamples, i.e. the option `--export <path>` has to be set. Here, `<path>` determines where the web application is generated.
 
 # Navigating through state spaces
 
