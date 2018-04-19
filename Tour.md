@@ -20,7 +20,7 @@ We recommend to follow the analysis described below while retracing the individu
 
 ##### Try it yourself!
 We provide an archive containing a binary of Attestor and all example files considered on this page [here](https://github.com/moves-rwth/attestor/raw/site/attestor-tour-examples.zip).
-Please notice that Attestor requires [Java JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) in order to run (cf. [[system requirements|wiki#system-requirements]]).
+Please notice that Attestor requires [Java JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) in order to run (cf. [[system requirements|Home#system-requirements]]).
 Moreover, please make sure that `JAVA_HOME` is set correctly.
 Further information on installing other versions of Attestor are found [[here|wiki#installation]].
 
