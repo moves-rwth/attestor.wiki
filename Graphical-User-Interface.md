@@ -3,8 +3,8 @@ The main purpose is to enable a convenient way to explore generated [[state spac
 
 # Contents
 
-- [[Getting started|Graphical-User-Interface#Getting-started]]
-- [[Analysis dashboard|Graphical-User-Interface#Analysis-dashboard]]
+- [[Getting started|Graphical-User-Interface#getting-started]]
+- [[Analysis dashboard|Graphical-User-Interface#analysis-dashboard]]
 - [[Navigating through state spaces|Graphical-User-Interface#navigating-through-state-spaces]]
 - [[Selected states|Graphical-User-Interface#selected-states]]
 
