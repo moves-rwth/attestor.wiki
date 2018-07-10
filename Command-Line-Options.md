@@ -1,9 +1,9 @@
 This is a collection of all command line options within Attestor sorted by category.
-* [[ General Options |Command-Line-Options#General-Options]]
-* [[ Input Options |Command-Line-Options#Input-Options]]
-* [[ Options Guiding Abstraction and Concretisation|Command-Line-Options#Options-Guiding-Abstraction-and-Concretisation]]
-* [[ Analysis Options |Command-Line-Options#Analysis-Options]]
-* [[ Export Options |Command-Line-Options#Export-Options]]
+* [[ General Options |Command-line-options#general-options]]
+* [[ Input Options |Command-line-options#input-options]]
+* [[ Options Guiding Abstraction and Concretisation|command-line-options#Options-guiding-abstraction-and-concretisation]]
+* [[ Analysis Options |Command-line-options#analysis-options]]
+* [[ Export Options |Command-line-options#export-options]]
 
 ## General Options
 
