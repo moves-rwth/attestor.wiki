@@ -74,6 +74,14 @@ Please confer [[syntax for heap configurations|Heap-Configuration-Syntax]] for f
 
 If `--root-path` ([[link|Command-Line-Options#--root-path--rp-path]]) is set then the common root path is added as a prefix to the initial heap file.
 
+### `--initial-heap`, `-ih`, _SYMBOLIC_HEAP_FILE_
+
+Determines the heap of the [[initial state|Glossary#initial-state]] as the as the [[heap configuration|Glossary#heap-configuration]] corresponding to the unique model of the [[symbolic heap|Glossary#symbolic-heap]] provided in _SYMBOLIC_HEAP_FILE_. If no initial heap is provided, the analysis assumes an initially empty heap. 
+
+Please confer the [[syntax for symbolic heaps|Symbolic-Heap-Syntax]] for further details on manually specifying initial states. 
+
+If `--root-path` ([[link|Command-Line-Options#--root-path--rp-path]]) is set then the common root path is added as a prefix to the initial heap file.
+
 ### `--method`, `-m` _METHOD_NAME_
 
 Sets the name of the top-level method in the class determined by `--class` ([[link|Command-Line-Options#--class--c-classname]]) that should be analyzed.
