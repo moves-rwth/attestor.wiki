@@ -63,6 +63,8 @@ The following software has to be installed prior to the installation of Attestor
 - [Apache Maven][4]
 - Since Attestor uses [soot][13], please make sure that rt.jar is in your `CLASSPATH` and that `JAVA_HOME` is set correctly.
 
+Both the README and the Wiki cover _Attestor version 0.4.0_. Please confer previous revisions for documentation of older versions.
+
 ## Reproducing Benchmarks
 
 We distribute executable bundles consisting of the latest stable Attestor version together will all benchmarks on [maven central](https://mvnrepository.com/artifact/de.rwth.i2/attestor-examples). 
