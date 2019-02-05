@@ -66,6 +66,13 @@ Please confer [[syntax for graph grammars|Graph-Grammar-Syntax]] for further det
 
 If `--root-path` ([[link|Command-Line-Options#--root-path--rp-path]]) is set then the common root path is added as a prefix to the grammar file.
 
+### `--inductive-predicates`, `-sid` _SID_FILE_
+
+Loads a user-supplied [[system of inductive predicate definitions|Glossary#system-of-inductive-predicate-definitions]] (SID) written in a fragment of symbolic heap separation logic. The SID will internally be converted into a [[graph grammar|Glossary#hyperedge-replacement-grammar]]. Please confer the [[syntax for inductive predicate definitions|SID-Syntax]] for further details on writing custom predicate definitions.
+
+If `--root-path` ([[link|Command-Line-Options#--root-path--rp-path]]) is set then the common root path is added as a prefix to the input file.
+
+
 ### `--initial`, `-i` _INITIAL_HEAP_FILE_
 
 Determines the heap of the [[initial state|Glossary#initial-state]] as the [[heap configuration|Glossary#heap-configuration]] provided in _INITIAL_HEAP_FILE_. If no initial heap is provided, the analysis assumes an initially empty heap.
