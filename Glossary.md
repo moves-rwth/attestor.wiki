@@ -300,11 +300,22 @@ After that, the [[abstract program semantics|Glossary#abstract-semantics]] is co
 ### Spurious Counterexample
 
 A [[counterexample|Glossary#counterexample]] is spurious, if it does not correspond to an actually possible program execution. This is typically caused by the fact that program states in a counterexample contain [[abstract heap configurations|Glossary#abstract-heap-configuration]] that capture a set of heap configurations.
-It is thus possible that there exists a state with an abstract heap configuration such that for all heap configurations in its [[heap language|Glossary#heap-language]], executing the [[concrete semantics|Glossary#concrete-semantics]] does not lead to a heap configuration in the heap language of the heap configuration of the successor state in the counterexample.  
+It is thus possible that there exists a state with an abstract heap configuration such that for all heap configurations in its [[heap language|Glossary#heap-language]], executing the [[concrete semantics|Glossary#concrete-semantics]] does not lead to a heap configuration in the heap language of the heap configuration of the successor state in the counterexample. 
+
+### Symbolic Heap
+A symbolic heap is a formula in a fragment of [separation logic](https://en.wikipedia.org/wiki/Separation_logic). 
+Symbolic heaps are formulas in prenex normal form consisting of both free variables, which in our case are interpreted as program [[variables|Glossary#attached-variable]] (or [[external nodes|Glossary#external-node]] for [[predicate definitions|Glossary#system-of-inductive-predicate-definitions]]), and existentially quantified variables.
+In terms of [[heap configurations|Glossary#abstract-heap-configuration]], the latter roughly correspond to internal nodes. The edges of a heap configuration are determined by the spatial part of a symbolic heap, i.e., all points-to assertions connected by the separating conjunction. Furthermore, symbolic heaps may contain predicate calls, which correspond to [[nonterminal edges|Glossary#nonterminal]] in terms of heap configurations.
+In addition to that, symbolic heaps may contain pure formulas, i.e. equalities between variables.
+These formulas have no direct correspondence in the world of hypergraphs. Instead, every node in a hypergraph corresponds to the equivalence class of some variable with respect to all pure formulas.
+
+For a detailed description of the syntax of symbolic heaps supported by Attestor, please confer [[this page|Symbolic-Heap-Syntax]].
 
 ### System of Inductive Predicate Definitions
 A system of inductive predicate definitions in the fragment symbolic heap fragment of separation logic, SID for short, is a finite set of rules mapping predicate symbols to [[symbolic heaps|Glossary#symbolic-heap]].
 Every rule of an SID is (under careful syntactic restrictions; see [[SID-Syntax]]) equivalent to a rule of a [[context-free graph grammar|Glossary#hyperedge-replacement-grammar]], where the predicate symbol on the left-hand side of a rule corresponds to a [[nonterminal symbol|Glossary#nonterminal]] and the symbolic heap on the right-hand side of a rule corresponds to an [[abstract heap configurations|Glossary#abstract-heap-configuration]].
+
+For a detailed description of the syntax of systems of inductive predicate definitions supported by Attestor, please confer [[this page|SID-Syntax]].
 
 ### Tentacle
 
