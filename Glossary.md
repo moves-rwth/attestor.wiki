@@ -302,6 +302,10 @@ After that, the [[abstract program semantics|Glossary#abstract-semantics]] is co
 A [[counterexample|Glossary#counterexample]] is spurious, if it does not correspond to an actually possible program execution. This is typically caused by the fact that program states in a counterexample contain [[abstract heap configurations|Glossary#abstract-heap-configuration]] that capture a set of heap configurations.
 It is thus possible that there exists a state with an abstract heap configuration such that for all heap configurations in its [[heap language|Glossary#heap-language]], executing the [[concrete semantics|Glossary#concrete-semantics]] does not lead to a heap configuration in the heap language of the heap configuration of the successor state in the counterexample.  
 
+### System of Inductive Predicate Definitions
+A system of inductive predicate definitions in the fragment symbolic heap fragment of separation logic, SID for short, is a finite set of rules mapping predicate symbols to [[symbolic heaps|Glossary#symbolic-heap]].
+Every rule of an SID is (under careful syntactic restrictions; see [[SID-Syntax]]) equivalent to a rule of a [[context-free graph grammar|Glossary#hyperedge-replacement-grammar]], where the predicate symbol on the left-hand side of a rule corresponds to a [[nonterminal symbol|Glossary#nonterminal]] and the symbolic heap on the right-hand side of a rule corresponds to an [[abstract heap configurations|Glossary#abstract-heap-configuration]].
+
 ### Tentacle
 
 A tentacle is a pair consisting of a [[hyperedge|Glossary#hyperedge]] and a natural number between 0 and the rank of the edge's label minus one. It thus uniquely identifies a position in a hyperedge's sequence of [[attached nodes|Glossary#attached-node]].
