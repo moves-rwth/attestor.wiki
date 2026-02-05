@@ -20,6 +20,10 @@ Abstraction within Attestor is performed by applying [[graph grammar|Glossary#hy
 
 An abstract heap configuration is a [[heap configuration|Glossary#heap-configuration]] that contains at least one [[hyperedge|Glossary#hyperedge]] which is labelled with a [[nonterminal|Glossary#nonterminal]].
 
+### Abstraction Rules
+
+Functions mapping an abstract index from the left hand side of an rule to indices for the right hand side and vice versa used for a termination check.
+
 ### Admissible Heap Configuration
 
 An admissible heap configuration is a [[heap configuration|Glossary#heap-configuration]] that contains no [[violation points|Glossary#violation-point]].
@@ -239,6 +243,10 @@ A nonterminal symbol is a [[label|Glossary#label]] that is used within Attestor 
 ### Phase
 
 Attestor is organized in phases, e.g. parsing, state space generation, model-checking, etc., that are executed in sequence.
+
+### Predicate Analysis
+
+An anaylsis to check for termination on the program using [[abstraction rules|Glossary#abstraction-rules]]. It checks a sufficient set of loop-inducing states whether they allow non-termination and if all of them disallow non-termination, returns a result on termination. 
 
 ### Program State
 
