@@ -205,7 +205,7 @@ By default, the maximal number of nodes is set to 50.
 
 ### `--predicate`
 
-Activates the [[predicate anaylsis|Glossary#predicate-analysis]] on the given program. Requires [[defining abstraction rules|Command-Line-Options#--abstraction-rule]] to be set or given by predefined abstraction rules.
+Activates the [[predicate anaylsis|Glossary#predicate-analysis]] on the given program. Requires [[defining abstraction rules|Command-Line-Options#--abstraction-rule-abstraction-rule_file]] to be set or given by predefined abstraction rules.
 
 By default the predicate analysis is disabled.
 
