@@ -109,6 +109,14 @@ Please confer the list of [[predefined data structures|Predefined-Data-Structure
 
 Renames the provided class, i.e. [[node type|Glossary#type]], together with the [[selectors|Glossary#selector]] of the specified class.
 
+### `--abstraction-rule` _ABSTRACTION-RULE_FILE_
+
+Determines file with the [abstraction rules|Glossary#abstraction-rules] for the predicate anaylsis checking for termination.
+
+Please confer the [[syntax for abstraction rules|Abstraction-Rules-Syntax]] for further details on manually specifying initial states. 
+
+If `--root-path` ([[link|Command-Line-Options#--root-path--rp-path]]) is set then the common root path is added as a prefix to the initial heap file.
+
 ## Options Guiding Abstraction and Concretisation
 
 ### `--admissible-abstraction`, `-a`
@@ -194,6 +202,12 @@ By default, the maximal number of program states is set to 5000.
 Determines the maximal number of [[nodes|Glossary#node]] encountered within the [[heap configuration|Glossary#heap-configuration]] of any [[program state|Glossary#program-state]] until the analysis is aborted.
 
 By default, the maximal number of nodes is set to 50.
+
+### `--predicate`
+
+Activates the [[predicate anaylsis|Glossary#predicate-analysis]] on the given program. Requires [[defining abstraction rules|Command-Line-Options#--abstraction-rule]] to be set or given by predefined abstraction rules.
+
+By default the predicate analysis is disabled.
 
 ## Export Options
 
