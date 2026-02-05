@@ -111,7 +111,7 @@ Renames the provided class, i.e. [[node type|Glossary#type]], together with the 
 
 ### `--abstraction-rule` _ABSTRACTION-RULE_FILE_
 
-Determines file with the [abstraction rules|Glossary#abstraction-rules] for the predicate anaylsis checking for termination.
+Determines file with the [[abstraction rules|Glossary#abstraction-rules]] for the predicate anaylsis checking for termination.
 
 Please confer the [[syntax for abstraction rules|Abstraction-Rules-Syntax]] for further details on manually specifying initial states. 
 
